@@ -6,7 +6,7 @@
 
 I study Materials Science and Engineering at Inha University. I build battery cells and study how electrode fabrication affects electrode structure and cell performance.
 
-**Email**　[deepdeepblueseo@gmail.com](mailto:deepdeepblueseo@gmail.com)
+**Contact**　[Email](mailto:deepdeepblueseo@gmail.com) · [LinkedIn](https://www.linkedin.com/in/hyungju-seo-6366683a5/) · [GitHub](https://github.com/xeohj7)
 
 ### Education
 
