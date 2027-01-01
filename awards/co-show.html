@@ -11,9 +11,260 @@
 <nav><a href="../index.html#awards">← Awards</a><a href="../index.html">Hyungju Seo</a></nav>
 <article><header><div class="meta"><b>CO-SHOW · Busan Mayor’s Award</b><span>28 Nov 2025</span></div><h1>Pouch-cell layout and wiring for a humanoid robot</h1></header>
 <p class="role"><strong>My role</strong> Electrode fabrication, AutoCAD layout, pack wiring and budget management.</p>
-<p><a href="#robot-demo">Watch the robot demo · 8 sec</a></p>
+<p><a href="#robot-demo">Watch the robot demo · 8 sec</a> &nbsp;·&nbsp; <a href="#coating">Electrode fabrication</a></p>
 <h2>Designing for a fixed battery compartment</h2>
 <p>The competition evaluated capacity relative to pack size. Each pouch cell provided approximately 380 mAh. Adding cells left less space for the tabs, protection board and connector, so I mapped the cell positions and wire routing together in AutoCAD.</p>
+<h2 id="coating">Double-sided NCM811 cathode fabrication</h2>
+<p>I worked on coating both sides of the current collector for the robot’s pouch cells. The first side had to dry flat enough for us to coat the reverse. I compared the coating settings with the thickness of each face after drying and roll pressing.</p>
+<h3>From curling to repeatable two-sided coatings</h3>
+<p>In September, a 148 µm coating setting yielded a 41 µm dry layer on the first face of sample 0918_1. The coating was uneven and the foil curled, preventing us from coating the reverse. At 133 µm on September 29, both faces dried to 31 µm, but the slurry was too fluid.</p>
+<p>We kept the 133 µm setting and reduced the NMP volume from 4,000 µL to 3,600–3,700 µL. Across <strong>six samples on October 2 and 10</strong>, both faces measured <strong>30–31 µm</strong> after drying. The recorded thicknesses were unchanged after pressing.</p>
+<div class="scroll"><table class="gallery">
+<thead>
+<tr>
+<th align="left">Coated current collector</th>
+<th align="left">Electrode surfaces</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><a class="photo" href="../assets/coating.jpg"><img src="../assets/coating.jpg" alt="Coated current collector"></a></td>
+<td align="left"><a class="photo" href="../assets/pair.jpg"><img src="../assets/pair.jpg" alt="Electrode surfaces"></a></td>
+</tr>
+</tbody></table></div>
+<p><em>Photographs from the SBRC September project report.</em></p>
+
+<h3>Adjusting viscosity and removing bubbles</h3>
+<p>On October 16, the slurry appeared unusually viscous. Two samples prepared at the same nominal settings measured 33 and 100 µm per face after drying. We increased NMP to 3,800 µL for the next trial. On October 20, we also used a desiccator to remove bubbles before coating and observed a smoother surface.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>October 20 sample</th>
+<th align="right">After drying</th>
+<th align="right">After pressing</th>
+<th align="right">Reduction</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>First</td>
+<td align="right">39 µm</td>
+<td align="right">34 µm</td>
+<td align="right">12.8%</td>
+</tr>
+<tr>
+<td>Second</td>
+<td align="right">41.5 µm</td>
+<td align="right">36.5 µm</td>
+<td align="right">12.0%</td>
+</tr>
+</tbody></table></div>
+<p>Both samples lost 5 µm per face during pressing. The October 23 recipe specified a <strong>20% reduction</strong> in coating thickness, excluding the foil. The October 20 measurements provide a baseline for that target. Several conditions changed across trials, so the measurements cannot isolate the effect of NMP alone.</p>
+<details><summary>Fabrication log · September 17–October 20, 2025</summary>
+
+<p>All thicknesses are in µm. Paired readings refer to opposite faces. A dash indicates an unrecorded measurement. Solids values follow the fabrication log.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Sample</th>
+<th align="right">NMP (µL)</th>
+<th align="right">Solids (wt%)</th>
+<th align="right">Setting per face</th>
+<th align="right">Dried</th>
+<th align="right">Pressed</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Sep 17</td>
+<td>0917_1</td>
+<td align="right">4,000</td>
+<td align="right">52</td>
+<td align="right">103</td>
+<td align="right">25 / 25</td>
+<td align="right">22 / 22</td>
+</tr>
+<tr>
+<td>Sep 18–19</td>
+<td>0918_1</td>
+<td align="right">4,050</td>
+<td align="right">51.7</td>
+<td align="right">148</td>
+<td align="right">41 / —</td>
+<td align="right">—</td>
+</tr>
+<tr>
+<td>Sep 18–19</td>
+<td>0918_2</td>
+<td align="right">4,000</td>
+<td align="right">52</td>
+<td align="right">148</td>
+<td align="right">41 / —</td>
+<td align="right">—</td>
+</tr>
+<tr>
+<td>Sep 29</td>
+<td>0929_1</td>
+<td align="right">4,000</td>
+<td align="right">52</td>
+<td align="right">133</td>
+<td align="right">31 / 31</td>
+<td align="right">31 / 31</td>
+</tr>
+<tr>
+<td>Oct 2</td>
+<td>1002_1-1</td>
+<td align="right">3,600 / 3,700</td>
+<td align="right">54.6 / 54</td>
+<td align="right">133</td>
+<td align="right">31 / 31</td>
+<td align="right">31 / 31</td>
+</tr>
+<tr>
+<td>Oct 2</td>
+<td>1002_1-2</td>
+<td align="right">3,700</td>
+<td align="right">54</td>
+<td align="right">133</td>
+<td align="right">31 / 31</td>
+<td align="right">31 / 31</td>
+</tr>
+<tr>
+<td>Oct 2</td>
+<td>1002_2</td>
+<td align="right">3,700</td>
+<td align="right">54</td>
+<td align="right">133</td>
+<td align="right">30 / 30</td>
+<td align="right">30 / 30</td>
+</tr>
+<tr>
+<td>Oct 10</td>
+<td>1010_1-1</td>
+<td align="right">3,700</td>
+<td align="right">54</td>
+<td align="right">133</td>
+<td align="right">31 / 31</td>
+<td align="right">31 / 31</td>
+</tr>
+<tr>
+<td>Oct 10</td>
+<td>1010_1-2</td>
+<td align="right">3,700</td>
+<td align="right">54</td>
+<td align="right">133</td>
+<td align="right">30 / 30</td>
+<td align="right">30 / 30</td>
+</tr>
+<tr>
+<td>Oct 10</td>
+<td>1010_2</td>
+<td align="right">3,700</td>
+<td align="right">54</td>
+<td align="right">133</td>
+<td align="right">31 / 31</td>
+<td align="right">31 / 31</td>
+</tr>
+<tr>
+<td>Oct 16</td>
+<td>1016_1</td>
+<td align="right">3,700</td>
+<td align="right">54</td>
+<td align="right">133</td>
+<td align="right">33 / 33</td>
+<td align="right">33 / 33</td>
+</tr>
+<tr>
+<td>Oct 16</td>
+<td>1016_2</td>
+<td align="right">3,700</td>
+<td align="right">54</td>
+<td align="right">133</td>
+<td align="right">100 / 100</td>
+<td align="right">100 / 100</td>
+</tr>
+<tr>
+<td>Oct 17</td>
+<td>1017_1</td>
+<td align="right">3,800</td>
+<td align="right">54</td>
+<td align="right">143</td>
+<td align="right">40 / 40</td>
+<td align="right">37.5 / 37.5</td>
+</tr>
+<tr>
+<td>Oct 17</td>
+<td>1017_2</td>
+<td align="right">3,800</td>
+<td align="right">54</td>
+<td align="right">143</td>
+<td align="right">40 / 40</td>
+<td align="right">37.5 / 37.5</td>
+</tr>
+<tr>
+<td>Oct 20</td>
+<td>First</td>
+<td align="right">3,800</td>
+<td align="right">54</td>
+<td align="right">133</td>
+<td align="right">39 / 39</td>
+<td align="right">34 / 34</td>
+</tr>
+<tr>
+<td>Oct 20</td>
+<td>Second</td>
+<td align="right">3,800</td>
+<td align="right">54</td>
+<td align="right">133</td>
+<td align="right">41.5 / 41.5</td>
+<td align="right">36.5 / 36.5</td>
+</tr>
+</tbody></table></div>
+<p>The duplicate entry for 0929_1 appears once. The 100 µm reading for 1016_2 is retained as recorded. We excluded the tape-marked area of 1017_2 from use.</p>
+</details>
+
+<h3>October 23 formulation and process</h3>
+<p>The dry blend contained <strong>90% NCM811, 6% Super P and 4% PVDF</strong> by mass. We coated each face at a setting of <strong>133 µm</strong> and a speed of <strong>3 mm/s</strong>.</p>
+<details><summary>Batch composition and processing conditions</summary>
+
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Function</th>
+<th align="right">Batch quantity</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>NCM811</td>
+<td>Active material</td>
+<td align="right">4.000 g</td>
+</tr>
+<tr>
+<td>Super P carbon black</td>
+<td>Conductive additive</td>
+<td align="right">0.267 g</td>
+</tr>
+<tr>
+<td>PVDF</td>
+<td>Binder</td>
+<td align="right">0.178 g</td>
+</tr>
+<tr>
+<td>NMP</td>
+<td>Solvent</td>
+<td align="right">3.898 g (3,800 µL)</td>
+</tr>
+</tbody></table></div>
+<p>The listed masses give 4.445 g of solids in 8.343 g of slurry, or 53.3 wt% solids. The recipe lists 54 wt%. The binder premix is labeled 5 wt% PVDF. Using the full listed solvent mass gives 4.37 wt% PVDF in the premix.</p>
+<ol>
+<li><strong>Binder premix.</strong> We mixed PVDF and NMP with seven zirconia balls in two one-minute intervals at 1,700 rpm.</li>
+<li><strong>Slurry mixing.</strong> After adding NCM811 and Super P, we repeated a five-minute interval followed by a one-minute interval three times at 1,700 rpm.</li>
+<li><strong>Collector preparation.</strong> We split 15 cm wide foil lengthwise into two strips or used 9 cm wide foil.</li>
+<li><strong>Coating and drying.</strong> We dried the first coated face at 80 °C for 30 minutes, then coated the reverse and dried it at 80 °C for one hour.</li>
+<li><strong>Roll pressing.</strong> We subtracted the foil thickness from the total dry thickness, multiplied the remaining thickness by 0.8 and added the foil thickness back to set the target.</li>
+<li><strong>Storage.</strong> We labeled the electrodes and stored them between sheets of release paper in a desiccator.</li>
+</ol>
+</details>
+
 <h2>From startup to standing</h2>
 <p>Our robot powered on but lost power as it stood up. We increased the number of cells in parallel from two to four and rerouted the wiring. I checked the assembled pack against the drawing and inspected the terminals with the team.</p>
 <div class="scroll"><table class="gallery">
@@ -66,21 +317,6 @@
 </tr>
 </tbody></table></div>
 <p>The revised pack powered the robot for <strong>about one hour</strong>. Because we changed the parallel configuration and wiring together, the test could not isolate their individual effects.</p>
-<h2>Electrode coating</h2>
-<p>The original slurry formulation produced a different viscosity during preparation for the final round. We raised the solvent mass from about 45% to at least 50% of the solids mass to restore coating consistency.</p>
-<div class="scroll"><table class="gallery">
-<thead>
-<tr>
-<th align="left">Coated current collector</th>
-<th align="left">Electrode surfaces</th>
-</tr>
-</thead>
-<tbody><tr>
-<td align="left"><a class="photo" href="../assets/coating.jpg"><img src="../assets/coating.jpg" alt="Coated current collector"></a></td>
-<td align="left"><a class="photo" href="../assets/pair.jpg"><img src="../assets/pair.jpg" alt="Electrode surfaces"></a></td>
-</tr>
-</tbody></table></div>
-<p><em>Source: SBRC September project report.</em></p>
 </article>
 <nav><a href="../index.html#awards">← Awards</a><a href="./mini-car.html">Next · Mini Car Battery Challenge · 2nd Place →</a></nav>
 </main></body></html>
