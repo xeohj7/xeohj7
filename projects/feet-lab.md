@@ -4,11 +4,15 @@
 
 > **MoS₂ Thin Films · FEET Lab** · Mar–Jul 2024
 
-**Undergraduate researcher** · Chemical vapor deposition (CVD), Raman spectroscopy and thin-film device fabrication.
+**Undergraduate researcher · Prof. Ki-Joon Jeon · Inha University**
 
-## Investigating weak Raman signals
+**My role** · I varied the substrate temperature during chemical vapor deposition (CVD), compared MoS₂ films using Raman spectroscopy and helped fabricate thin-film devices.
 
-I participated in research on how palladium sulfidation affects the phase of monolayer MoS₂ for the hydrogen evolution reaction. Weak Raman signals made it difficult to identify phase changes in several samples. I first examined whether growth conditions affected film formation.
+## Why the crystal phase mattered
+
+In a 2023 study, Mai and colleagues, including Prof. Ki-Joon Jeon, reported that sulfurizing palladium deposited on monolayer MoS₂ increased the fraction of the metallic 1T phase. The team studied this change in the context of catalysis for the hydrogen evolution reaction.
+
+In my experiments, weak Raman signals made it difficult to identify the crystal phase in several samples. I investigated whether changing the substrate temperature during growth could improve film formation and yield clearer spectra.
 
 ## Substrate temperature and film growth
 
@@ -20,7 +24,12 @@ I varied the CVD substrate temperature while holding other synthesis settings co
 | Raman spectra remained weak in some samples. | The data did not establish a consistent increase in signal intensity. |
 | Phase assignment remained ambiguous. | I withheld a phase assignment for samples with insufficient signal. |
 
-The growth observations supported further process adjustments. Establishing a phase change would require clearer spectroscopic evidence.
+Improved film formation alone could not establish whether the fraction of the 1T phase had changed.
+
+## Related lab publication
+
+H. D. Mai et al. (2023). [Pd Sulfidation-Induced 1T-Phase Tuning in Monolayer MoS₂ for Hydrogen Evolution Reaction](https://doi.org/10.1002/aenm.202300183) · *Advanced Energy Materials*  
+DOI 10.1002/aenm.202300183
 
 ---
 
