@@ -10,7 +10,7 @@ I study Materials Science and Engineering at Inha University. I build battery ce
 
 ### Education
 
-<strong>Inha University</strong> · Materials Science and Engineering  
+<strong>Inha University2022-2027</strong> · Materials Science and Engineering  
 Minor in Secondary Battery Engineering
 
 - **Materials and semiconductors** · Materials thermodynamics, electronic materials, semiconductor devices and fabrication
