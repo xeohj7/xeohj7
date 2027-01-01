@@ -13,22 +13,22 @@
 
 <table>
 <tr>
-<td valign="top" width="50%">
+<td valign="top" width="430">
 <h3>Awards　학부 수상</h3>
 <p><a href="./awards/co-show.md"><strong>CO-SHOW · 부산광역시장상</strong></a><br>4병렬 배터리 팩으로 로봇 약 1시간 구동</p>
 <p><a href="./awards/mini-car.md"><strong>미니카 코인셀 · 2위</strong></a><br>와인딩 셀 방전 용량 20–25 mAh</p>
 <p><a href="./awards/idea.md"><strong>Cl In Duck · 아이디어 경진대회 은상</strong></a><br>수거 경로 모의실험에서 이동 거리 51.2% 단축</p>
-<p><a href="./awards/hong-kong.md"><strong>홍콩 글로벌 프로젝트 · 1위</strong></a><br>2026년 1월 글로벌 프로젝트 수상</p>
-<p><a href="./awards/sbrc.md"><strong>COSS 이차전지 동아리 · 우수상</strong></a><br>SBRC 동아리 단체 수상</p>
+<p><a href="./awards/hong-kong.md"><strong>홍콩 글로벌 프로젝트 · 1위</strong></a><br>이차전지 기술 동향 조사 및 결과 발표</p>
+<p><a href="./awards/sbrc.md"><strong>COSS 이차전지 동아리 · 우수상</strong></a><br>총무로 실험 예산과 재료 구매 일정 관리</p>
 </td>
-<td valign="top" width="50%">
+<td valign="top" width="430">
 <h3>Projects　학부 프로젝트</h3>
 <p><a href="./projects/flotation.md"><strong>폐배터리 부유선별 · 졸업 프로젝트</strong></a><br>탄소 순도 97.4% · 회수율 83.9%</p>
 <p><a href="./projects/inductrl.md"><strong>InduCTRL · 자동 교반기</strong></a><br>17회 중 15회에서 정지 판단과 육안 관찰 일치</p>
 <p><a href="./projects/characterization.md"><strong>이차전지 소재분석공학</strong></a><br>흑연 음극과 전해질 분석 보고서 6편 작성</p>
 <p><a href="./projects/sodium-ion.md"><strong>소듐이온전지 · 산학 프로젝트</strong></a><br>충전 상태별 임피던스와 발열 특성 비교</p>
 <p><a href="./projects/alpha.md"><strong>전기차 회생제동 · 알파프로젝트</strong></a><br>충전 조건과 배터리 열화의 관계 조사</p>
-<p><a href="./projects/et-lab.md"><strong>ET Lab · 리튬 금속 패터닝</strong></a><br>레이저 가공 후 충방전한 전극을 SEM으로 관찰</p>
+<p><a href="./projects/et-lab.md"><strong>ET Lab · 리튬 금속 패터닝</strong></a><br>충방전 후 전극 표면을 SEM으로 비교</p>
 <p><a href="./projects/feet-lab.md"><strong>FEET Lab · MoS₂ 박막 성장</strong></a><br>기판 온도별 박막 성장과 라만 스펙트럼 비교</p>
 </td>
 </tr>
