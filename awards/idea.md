@@ -32,6 +32,12 @@ The simulation reduced stops by 76% and distance by 51.2% across 100 simulated l
 
 *Source: 2026 Cl In Duck competition presentation.*
 
+## Cl In Duck · Competition poster
+
+[Open original PDF (Korean)](../assets/cl-in-duck-poster.pdf)
+
+[![Cl In Duck · 2026 Inha Idea Competition](../assets/cl-in-duck-poster.jpg)](../assets/cl-in-duck-poster.pdf)
+
 ---
 
 [Awards](../AWARDS.md)　·　[Next — COSS Battery Club · Excellence Award](./sbrc.md)
