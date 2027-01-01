@@ -30,6 +30,10 @@ Packaging and wiring differed between the two measurements, so these values cann
 
 ## Robot test
 
+[![Our humanoid robot moves its arms on stage during the 2025 CO-SHOW competition.](../assets/coshow-robot-demo.jpg)](https://xeohj7.github.io/xeohj7/awards/co-show.html#robot-demo)
+
+[Watch the robot demo · 8 sec](https://xeohj7.github.io/xeohj7/awards/co-show.html#robot-demo)
+
 | Terminal check | Standing test |
 |:---|:---|
 | ![Terminal check](../assets/coshow-probe.jpg) | ![Standing test](../assets/coshow-robot.jpg) |
