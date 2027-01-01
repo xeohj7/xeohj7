@@ -32,7 +32,8 @@ Minor in Secondary Battery Engineering
 <h3>Research and Projects</h3>
 <p><a href="./projects/flotation.md"><strong>Battery Recycling · Capstone</strong></a><br>Graphite recovery from battery black mass by froth flotation</p>
 <p><a href="./projects/inductrl.md"><strong>InduCTRL · Advantech AIoT InnoWorks</strong></a><br>Mixing control using turbidity and motor power</p>
-<p><a href="./projects/characterization.md"><strong>Materials Characterization</strong></a><br>Graphite anode structure, surface chemistry and electrolyte composition</p>
+<p><a href="./projects/mc-technology.md"><strong>MC Technology · Industry Research</strong></a><br>Heater control and electrical fault monitoring for sprinkler freeze protection</p>
+<p><a href="./projects/characterization.md"><strong>Battery Materials Characterization</strong></a><br>Graphite anode thickness, surface chemistry and mass loss, plus electrolyte solvent identification</p>
 <p><a href="./projects/sodium-ion.md"><strong>Sodium-Ion Batteries · Industry Project</strong></a><br>How electrolyte salt composition affects interfacial resistance and thermal behavior in hard carbon</p>
 <p><a href="./projects/dft.md"><strong>Halide Solid Electrolytes · DFT</strong></a><br>Fluorine substitution and lithium-ion transport in Li₃InCl₆</p>
 <p><a href="./projects/alpha.md"><strong>Regenerative Braking · EVolve</strong></a><br>Battery capacity loss under repeated charging pulses</p>

@@ -12,11 +12,15 @@ Graphite recovery from battery black mass by froth flotation
 ### [InduCTRL · Advantech AIoT InnoWorks](./projects/inductrl.md)
 Mixing control using turbidity and motor power
 
+<a name="mc-technology"></a>
+### [MC Technology · Industry Research](./projects/mc-technology.md)
+Heater control and electrical fault monitoring for sprinkler freeze protection
+
 ## Materials characterization and electrochemistry
 
 <a name="characterization"></a>
-### [Materials Characterization](./projects/characterization.md)
-Graphite anode structure, surface chemistry and electrolyte composition
+### [Battery Materials Characterization](./projects/characterization.md)
+Graphite anode thickness, surface chemistry and mass loss, plus electrolyte solvent identification
 
 <a name="sodium-ion"></a>
 ### [Sodium-Ion Batteries · Industry Project](./projects/sodium-ion.md)
