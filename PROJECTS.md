@@ -1,33 +1,49 @@
-![연구 및 프로젝트](./assets/research-header.svg)
+[← 학부](./README.md)　/　**프로젝트**　　[수상 →](./AWARDS.md)
 
-[프로필](./README.md)　 · 　**연구·프로젝트**　 · 　[수상·활동](./AWARDS.md)　 · 　[교육·실습](./TRAINING.md)
+# 학부 프로젝트
 
-# 연구 및 프로젝트
+## 배터리·공정 설계
 
-## 공정 설계와 제어
+<a name="flotation"></a>
+### [폐배터리 음극재 부유선별](./projects/flotation.md)
+`졸업 프로젝트`　탄소 순도 **97.4%** · 회수율 **83.9%**
 
-| 연구 주제 | 수행 내용 | 주요 결과 및 관찰 |
-|---|---|---|
-| <a name="flotation"></a>**[폐배터리 블랙파우더의 부유선별](./projects/flotation.md)**<br>졸업 프로젝트 | 전처리 조건별 시료 준비, 부유물·침강물 회수, ICP 농도 환산 및 XRD 자료 검토 | 팀의 공정 평가에서 회수 산물의 탄소 순도는 97.4%, 원료에 포함된 탄소의 회수율은 83.9%였습니다. |
-| <a name="inductrl"></a>**[InduCTRL 자동 교반기](./projects/inductrl.md)**<br>어드밴텍 AIoT InnoWorks | 교반 실험 설계, 센서·모터 연동, 정지 후 탁도와 침전 상태 비교 | 제어기는 정지 후 10초에 재가동 여부를 결정했지만 55건 중 51건에서 작업자는 그보다 늦게 모터를 켰습니다. |
+<a name="inductrl"></a>
+### [InduCTRL 자동 교반기](./projects/inductrl.md)
+`어드밴텍 AIoT InnoWorks`　ADAM-3600으로 교반기를 제어하고 **정지·재가동 55쌍**을 분석해 제어기와 작업자의 판단 시점을 비교했습니다.
 
-## 전기화학 및 재료 분석
+## 소재 분석·전기화학
 
-| 연구 주제 | 수행 내용 | 주요 결과 및 관찰 |
-|---|---|---|
-| <a name="sodium-ion"></a>**[소듐이온전지 하드카본 음극](./projects/sodium-ion.md)**<br>산학 프로젝트 팀장 | 실험 설계, 하프셀 제작, 충방전 조건 설정 및 EIS·DSC 분석 | 전해질 5종 중 NaFSI 단독 조성에서 계면 저항이 가장 낮았으며, DSC 곡선의 최저점 온도는 NaPF₆와 NaFSI의 몰비가 7∶3일 때 가장 높았습니다. |
-| <a name="characterization"></a>**[흑연 음극 및 전해질 분석](./projects/characterization.md)**<br>소재분석공학 | 시료 전처리, 장비 실습 및 분석 보고서 6편 작성 | 일부 단면에서 예상보다 얇은 영역을 관찰해 측정 위치별 SEM 영상과 EDX 원소 분포를 대조했습니다. |
-| <a name="ncm-dsc"></a>**[NCM 양극재의 열안정성](./projects/ncm-dsc.md)**<br>제3회 이차전지 혁신융합대학 연합경진대회 | SBRC 팀원으로 조성 및 충전 상태에 따른 NCM 전극의 DSC 비교 연구에 참여했습니다. | 완충 전극의 주요 발열 개시 온도는 NCM 811이 약 190 °C로, NCM 622보다 약 50 °C, NCM 523보다 약 60 °C 낮았습니다. |
-| <a name="alpha"></a>**[전기차 회생제동과 용량 변화](./projects/alpha.md)**<br>EVolve · 알파프로젝트 | 회생제동 과정의 배터리 스트레스 요인 분석 및 기술 조사 | 2C·10초 펄스 조건에서 10회차부터 30회차까지의 방전 용량 감소량은 45회군이 30회군보다 5.6 mAh 컸습니다. 두 조건은 누적 충전량도 달랐습니다. |
-| <a name="dft"></a>**[F 치환 Li₃InCl₆ 고체전해질](./projects/dft.md)**<br>공동 계산 연구 | VASP 기반 공동 연구에서 팀은 결정 구조, 전자 상태밀도 및 Li⁺ 이동 장벽을 비교했습니다. | 계산상 F 치환 후에도 Li⁺ 이동 경로가 유지됐습니다. 에너지 비교에서는 F가 격자에 잔류하는 경우보다 LiF를 형성하는 경우가 유리했습니다. |
+<a name="characterization"></a>
+### [흑연 음극과 전해질 분석](./projects/characterization.md)
+`소재분석공학`　분석 보고서 **6편** 작성
 
-## 학부연구
+<a name="sodium-ion"></a>
+### [소듐이온전지 하드카본 음극](./projects/sodium-ion.md)
+`산학 프로젝트`　NaPF₆와 NaFSI의 혼합비를 달리한 **전해질 5종**의 EIS·DSC 비교
 
-| 연구 주제 | 수행 내용 | 주요 결과 및 관찰 |
-|---|---|---|
-| <a name="et-lab"></a>**[리튬 금속 레이저 패터닝](./projects/et-lab.md)**<br>ET Lab 학부연구 | 레이저 가공 조건 조정, 전극 두께 및 패턴 제어, 셀 조립과 충방전 평가 | 가공 조건별로 충방전 후 전극 표면을 SEM으로 관찰하고 수지상 리튬의 형성 양상을 비교했습니다. |
-| <a name="feet-lab"></a>**[MoS₂ 박막 성장과 라만 분석](./projects/feet-lab.md)**<br>FEET Lab 학부연구 | CVD 기판 온도 조정, 라만 스펙트럼 비교 및 박막 소자 제작 참여 | 기판 온도를 조정한 후 박막 형성이 개선됐습니다. 라만 신호가 약해 해당 시료의 결정상 변화에 대한 판단은 보류했습니다. |
+<a name="dft"></a>
+### [F 치환 Li₃InCl₆ 할라이드 고체전해질](./projects/dft.md)
+`DFT · VASP`　결정 구조와 Li⁺ 이동 경로의 변화, LiF 형성 가능성 분석
 
-## 설계·제작 경진대회
+<a name="alpha"></a>
+### [전기차 회생제동](./projects/alpha.md)
+`알파프로젝트`　회생제동 펄스의 세기와 빈도에 따른 **30사이클** 방전 용량 변화
 
-[미니카 구동용 코인셀](./awards/mini-car.md)　 /　[CO-SHOW 로봇용 배터리 팩](./awards/co-show.md)　 /　[Cl In Duck · 수거 경로 최적화](./awards/idea.md)
+<a name="ncm-dsc"></a>
+### [NCM 양극재의 열안정성 분석](./projects/ncm-dsc.md)
+`제3회 이차전지 연합경진대회 참가`　NCM 523·622·811의 충전 상태별 DSC 곡선 비교
+
+## 학부 연구
+
+<a name="et-lab"></a>
+### [리튬 금속 레이저 패터닝](./projects/et-lab.md)
+`ET Lab`　충방전 후 표면 형상을 SEM으로 비교
+
+<a name="feet-lab"></a>
+### [MoS₂ 박막 성장](./projects/feet-lab.md)
+`FEET Lab`　기판 온도에 따른 박막 형성과 라만 신호 비교
+
+---
+
+[교육·실습 기록](./TRAINING.md)　·　[학부 수상 보기](./AWARDS.md)
