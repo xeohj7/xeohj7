@@ -19,8 +19,12 @@
 `소재분석공학`　분석 보고서 **6편** 작성
 
 <a name="sodium-ion"></a>
-### [소듐이온전지 열적 안정성](./projects/sodium-ion.md)
-`산학 프로젝트`　충전 상태별 임피던스와 발열 거동 비교
+### [소듐이온전지 하드카본 음극](./projects/sodium-ion.md)
+`산학 프로젝트`　NaPF₆와 NaFSI의 혼합비를 달리한 **전해질 5종**의 EIS·DSC 비교
+
+<a name="dft"></a>
+### [F 치환 Li₃InCl₆ 할라이드 고체전해질](./projects/dft.md)
+`DFT · VASP`　결정 구조와 Li⁺ 이동 경로의 변화, LiF 형성 가능성 분석
 
 <a name="alpha"></a>
 ### [전기차 회생제동](./projects/alpha.md)
