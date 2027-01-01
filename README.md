@@ -1,13 +1,16 @@
 ![Materials Engineering · Battery cells, thin films and process control](./materials-lab-notes.svg)
 
-<a href="./projects/characterization.md"><img align="right" width="142" src="./assets/graphite-field.svg" alt="흑연 음극 단면 SEM 사진 · 소재분석 기록 보기"></a>
-
 ### About Me
 
 신소재공학을 전공하며 배터리 셀을 만들고 전극의 변화를 분석했습니다.  
 측정값과 실제 동작이 다를 때는 공정 조건과 장비 상태를 함께 확인합니다.
 
-**Education**　[반도체 후공정 · LabVIEW](./TRAINING.md#labview)　/　[AI 반도체 교육](./TRAINING.md#ssa)
+### Education　학력 및 주요 과목
+
+**인하대학교**　신소재공학과 전공 · 특성화이차전지공학 부전공
+
+- **소재·반도체**　재료열역학 · 전자재료물성 · 반도체소자 · 반도체공정
+- **이차전지**　전기화학기초 · 소재분석공학 · 제조 PBL · 설계 실습
 
 <br clear="right">
 
@@ -33,3 +36,8 @@
 </td>
 </tr>
 </table>
+
+### Training　교육·실습
+
+- [반도체 후공정 교육](./TRAINING.md#labview)　LabVIEW 실습
+- [스마트 반도체 캠퍼스](./TRAINING.md#ssa)　AI 반도체 과정 이수
