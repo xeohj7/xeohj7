@@ -21,6 +21,10 @@ Minor in Secondary Battery Engineering
 <table>
 <tr>
 <td valign="top" width="430">
+<h3>Research &amp; Industry Experience</h3>
+<p><a href="./projects/mc-technology.md"><strong>MC Technology Co., Ltd.</strong></a><br><em>Student Researcher</em> · Jul–Sep 2026<br>Product benchmarking and prototype testing for sprinkler freeze protection.</p>
+<p><a href="./projects/et-lab.md"><strong>ET Lab · Inha University</strong></a><br><em>Undergraduate Research Intern</em> · Jan–Aug 2026<br>Laser patterning and electrochemical testing of lithium metal electrodes.</p>
+<p><a href="./projects/feet-lab.md"><strong>FEET Lab · Inha University</strong></a><br><em>Undergraduate Research Intern</em> · Mar–Jul 2024<br>CVD growth and Raman analysis of MoS₂ thin films.</p>
 <h3>Awards</h3>
 <p><a href="./awards/co-show.md"><strong>CO-SHOW · Busan Mayor’s Award</strong></a><br>Pouch-cell layout and wiring for a humanoid robot</p>
 <p><a href="./awards/mini-car.md"><strong>Mini Car Battery Challenge · 2nd Place</strong></a><br>Folding and winding double-sided electrodes in coin cells</p>
@@ -29,17 +33,14 @@ Minor in Secondary Battery Engineering
 <p><a href="./awards/sbrc.md"><strong>COSS Battery Club · Excellence Award</strong></a><br>Materials procurement and experiment planning for SBRC</p>
 </td>
 <td valign="top" width="430">
-<h3>Research and Projects</h3>
+<h3>Projects</h3>
 <p><a href="./projects/flotation.md"><strong>Battery Recycling · Capstone</strong></a><br>Graphite recovery from battery black mass by froth flotation</p>
 <p><a href="./projects/inductrl.md"><strong>InduCTRL · Advantech AIoT InnoWorks</strong></a><br>Mixing control using turbidity and motor power</p>
-<p><a href="./projects/mc-technology.md"><strong>MC Technology · Industry Research</strong></a><br>Heater control and electrical fault monitoring for sprinkler freeze protection</p>
 <p><a href="./projects/characterization.md"><strong>Battery Materials Characterization</strong></a><br>Graphite anode thickness, surface chemistry and mass loss, plus electrolyte solvent identification</p>
 <p><a href="./projects/sodium-ion.md"><strong>Sodium-Ion Batteries · Industry Project</strong></a><br>How electrolyte salt composition affects interfacial resistance and thermal behavior in hard carbon</p>
 <p><a href="./projects/dft.md"><strong>Halide Solid Electrolytes · DFT</strong></a><br>Fluorine substitution and lithium-ion transport in Li₃InCl₆</p>
 <p><a href="./projects/alpha.md"><strong>Regenerative Braking · EVolve</strong></a><br>Battery capacity loss under repeated charging pulses</p>
 <p><a href="./projects/ncm-dsc.md"><strong>NCM Cathodes · SBRC</strong></a><br>Effects of nickel content and state of charge on heat release</p>
-<p><a href="./projects/et-lab.md"><strong>Lithium Metal · ET Lab</strong></a><br>Surface morphology of laser-patterned lithium electrodes after cycling</p>
-<p><a href="./projects/feet-lab.md"><strong>MoS₂ Thin Films · FEET Lab</strong></a><br>Substrate temperature, film growth and Raman response in CVD-grown MoS₂</p>
 </td>
 </tr>
 </table>

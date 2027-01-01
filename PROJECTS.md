@@ -1,6 +1,23 @@
 [Profile](./README.md)　/　[Projects](./PROJECTS.md)　/　[Awards](./AWARDS.md)　/　[Training](./TRAINING.md)
 
-# Research and Projects
+# Research Experience and Projects
+
+## Research & Industry Experience
+
+<a name="mc-technology"></a>
+### [MC Technology Co., Ltd.](./projects/mc-technology.md)
+*Student Researcher* · Jul–Sep 2026  
+Product benchmarking and prototype testing for sprinkler freeze protection.
+
+<a name="et-lab"></a>
+### [ET Lab · Inha University](./projects/et-lab.md)
+*Undergraduate Research Intern* · Jan–Aug 2026  
+Laser patterning and electrochemical testing of lithium metal electrodes.
+
+<a name="feet-lab"></a>
+### [FEET Lab · Inha University](./projects/feet-lab.md)
+*Undergraduate Research Intern* · Mar–Jul 2024  
+CVD growth and Raman analysis of MoS₂ thin films.
 
 ## Process engineering
 
@@ -11,10 +28,6 @@ Graphite recovery from battery black mass by froth flotation
 <a name="inductrl"></a>
 ### [InduCTRL · Advantech AIoT InnoWorks](./projects/inductrl.md)
 Mixing control using turbidity and motor power
-
-<a name="mc-technology"></a>
-### [MC Technology · Industry Research](./projects/mc-technology.md)
-Heater control and electrical fault monitoring for sprinkler freeze protection
 
 ## Materials characterization and electrochemistry
 
@@ -37,14 +50,4 @@ Battery capacity loss under repeated charging pulses
 <a name="ncm-dsc"></a>
 ### [NCM Cathodes · SBRC](./projects/ncm-dsc.md)
 Effects of nickel content and state of charge on heat release
-
-## Undergraduate research
-
-<a name="et-lab"></a>
-### [Lithium Metal · ET Lab](./projects/et-lab.md)
-Surface morphology of laser-patterned lithium electrodes after cycling
-
-<a name="feet-lab"></a>
-### [MoS₂ Thin Films · FEET Lab](./projects/feet-lab.md)
-Substrate temperature, film growth and Raman response in CVD-grown MoS₂
 
