@@ -1,4 +1,4 @@
-[프로필](./README.md)　/　[프로젝트](./PROJECTS.md)　/　**교육·실습**　/　[수상](./AWARDS.md)
+[프로필](./README.md)　/　[프로젝트](./PROJECTS.md)　/　**교육·실습**　/　[학부 수상 프로젝트](./AWARDS.md)　/　[동아리 수상](./AWARDS.md#sbrc)
 
 # Training · 교육 및 실습
 

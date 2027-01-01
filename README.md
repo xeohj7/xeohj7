@@ -20,8 +20,15 @@ I build battery cells and automated mixing equipment. When a sensor reading does
 
 [반도체 후공정 및 LabVIEW](./TRAINING.md#labview)　·　[AI 반도체 교육](./TRAINING.md#ssa)
 
-### [03 · Awards　수상](./AWARDS.md)
+### [03 · Award-Winning Undergraduate Projects　학부 수상 프로젝트](./AWARDS.md)
 
-**2026**　아이디어 경진대회 은상 · 홍콩 글로벌 프로젝트 1위 · COSS 이차전지 동아리 우수상
+| 수상일 | 프로젝트 | 수상 내역 |
+|---|---|---|
+| 2026.07.02 | [공학교육혁신센터 아이디어 경진대회](./AWARDS.md#idea) | 은상 |
+| 2026.01.23 | [홍콩 글로벌 프로젝트](./AWARDS.md#hong-kong) | 1위 |
+| 2025.11.28 | [CO-SHOW 로봇용 배터리 팩](./AWARDS.md#co-show) | 부산광역시장상 |
+| 2025.11.07 | [미니카 구동용 코인셀](./AWARDS.md#mini-car) | 2위 |
 
-**2025**　[CO-SHOW 이차전지 설계·제작 경진대회 · 부산광역시장상](./AWARDS.md#co-show)　/　[미니카 코인셀 경진대회 · 2위](./AWARDS.md#mini-car)
+### [04 · Club Recognition　동아리 수상](./AWARDS.md#sbrc)
+
+2026.01.22　·　COSS 이차전지 동아리 **SBRC**　·　우수상
