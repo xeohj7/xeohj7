@@ -29,13 +29,13 @@ Minor in Secondary Battery Engineering
 <p><a href="./awards/co-show.md"><strong>CO-SHOW · Busan Mayor’s Award</strong></a> &nbsp;<sub>2025</sub><br>Pouch-cell layout and wiring for a humanoid robot</p>
 <p><a href="./awards/mini-car.md"><strong>Mini Car Battery Challenge · 2nd Place</strong></a> &nbsp;<sub>2025</sub><br>Zigzag folding of double-sided electrodes for coin cells</p>
 <p><a href="./awards/hong-kong.md"><strong>Hong Kong Global Project · 1st Place</strong></a> &nbsp;<sub>2026</sub><br>Electrode contact and interfacial reactions in solid-state batteries</p>
-<p><a href="./awards/idea.md"><strong>Cl In Duck · Silver Award</strong></a> &nbsp;<sub>2026</sub><br>Campus waste collection routes based on bin fill levels</p>
+<p><a href="./awards/idea.md"><strong>Cl In Duck · Silver Award</strong></a> &nbsp;<sub>2026</sub><br>Campus waste collection routes based on bin fill levels<br><a href="https://github.com/xeohj7/ClInDuck">View architecture on GitHub ↗</a></p>
 <p><a href="./awards/sbrc.md"><strong>COSS Battery Club · Excellence Award</strong></a> &nbsp;<sub>2026</sub><br>Materials procurement and experiment planning for SBRC</p>
 </td>
 <td valign="top" width="430">
 <h3>Projects</h3>
 <p><a href="./projects/sodium-ion.md"><strong>Sodium-Ion Batteries · Industry Project</strong></a> &nbsp;<sub>2026</sub><br>How electrolyte salt composition affects interfacial resistance and thermal behavior in hard carbon</p>
-<p><a href="./projects/inductrl.md"><strong>InduCTRL · Advantech AIoT InnoWorks</strong></a> &nbsp;<sub>2026</sub><br>Mixing control using turbidity and motor power</p>
+<p><a href="./projects/inductrl.md"><strong>InduCTRL · Advantech AIoT InnoWorks</strong></a> &nbsp;<sub>2026</sub><br>Mixing control using turbidity and motor power<br><a href="https://github.com/xeohj7/InduCTRL">View architecture on GitHub ↗</a></p>
 <p><a href="./projects/flotation.md"><strong>Battery Recycling · Capstone</strong></a> &nbsp;<sub>2026</sub><br>Graphite recovery from battery black mass by froth flotation</p>
 <p><a href="./projects/ncm-dsc.md"><strong>NCM Cathodes · SBRC</strong></a> &nbsp;<sub>2025</sub><br>Effects of nickel content and state of charge on heat release</p>
 <p><a href="./projects/alpha.md"><strong>Regenerative Braking · EVolve</strong></a> &nbsp;<sub>2025</sub><br>Battery capacity loss under repeated charging pulses</p>

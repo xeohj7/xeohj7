@@ -4,6 +4,8 @@
 
 > **Cl In Duck · Silver Award** · 2 Jul 2026
 
+[View architecture on GitHub ↗](https://github.com/xeohj7/ClInDuck)
+
 **Engineering Education Innovation Center Idea Competition** · Cl In Duck
 
 I connected an ultrasonic sensor to an ESP32 and reviewed the filtering logic and route simulation. The team investigated whether fill-level data could reduce visits to empty bins.

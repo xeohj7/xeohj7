@@ -4,6 +4,8 @@
 
 > **InduCTRL · Advantech AIoT InnoWorks** · Sep–Dec 2026
 
+[View architecture on GitHub ↗](https://github.com/xeohj7/InduCTRL)
+
 **My role** · Designing mixing trials, connecting the motor and sensors, and comparing turbidity readings with visible settling.
 
 [View the poster](#poster) · [Full resolution](../assets/inductrl-poster.jpg)
