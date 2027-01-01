@@ -1,4 +1,4 @@
-![Materials Engineering · Battery cells, thin films and process control](./header.svg)
+![Materials Engineering · Battery cells, thin films and process control](./materials-lab-notes.svg)
 
 I build battery cells and automated mixing equipment. When a sensor reading doesn’t match what I see on the bench, I investigate why.
 
