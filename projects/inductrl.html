@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mixing control using turbidity and motor power | Hyungju Seo</title><link rel="stylesheet" href="../portfolio.css"><script defer src="../viewer.js"></script></head>
+<body><main><a href="../index.html" aria-label="Hyungju Seo home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 212" width="960" height="212" role="img" aria-label="Materials engineering">
+<defs><pattern id="p" width="60" height="104" patternUnits="userSpaceOnUse"><path d="M0 0L30 17V52L0 69M30 17L60 0M30 52L60 69M0 69V104" fill="none" stroke="#293543" stroke-width="1.5"/><g fill="#6e91a4"><circle cx="30" cy="17" r="4"/><circle cx="30" cy="52" r="4"/></g></pattern><linearGradient id="g"><stop offset=".5" stop-color="#0d1117"/><stop offset="1" stop-color="#0d1117" stop-opacity="0"/></linearGradient></defs>
+<rect width="960" height="212" rx="16" fill="#0d1117"/><rect x="480" y="0" width="480" height="212" rx="16" fill="url(#p)"/><rect width="960" height="212" rx="16" fill="url(#g)"/>
+<path d="M750 69L780 52L810 69V104L780 121L750 104Z" fill="#77e4b024" stroke="#77e4b0" stroke-width="3"/><circle cx="780" cy="52" r="7" fill="#77e4b0"/>
+<text x="44" y="57" fill="#77e4b0" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-weight="650" font-size="16" letter-spacing="3">LAB NOTES</text>
+<text x="41" y="124" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-weight="700" font-size="54" letter-spacing="-2" fill="#eef3f8">Materials Engineering</text>
+<text x="45" y="171" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="23" fill="#a4b1c1">Battery cells · Thin films · Process control</text></svg></a>
+<nav><a href="../index.html#projects">← Projects</a><a href="../index.html">Hyungju Seo</a></nav>
+<article><header><div class="meta"><b>InduCTRL · Advantech AIoT InnoWorks</b><span>Sep–Dec 2026</span></div><h1>Mixing control using turbidity and motor power</h1></header>
+<p class="role"><strong>My role</strong> Designing mixing trials, connecting the motor and sensors, and comparing turbidity readings with visible settling.</p>
+<p><a href="#poster">View the poster</a> · <a href="../assets/inductrl-poster.jpg">Full resolution</a></p>
+<h2>Why the mixer stopped early</h2>
+<p>We varied calcium carbonate loading from 0.01 to 3 g in 1 L of water. As the loading approached 1 g, a stopping rule tuned for smaller doses stopped the motor too soon. The upper sensor reading stabilized even when powder remained on the bottom.</p>
+<p>I monitored the sensor voltage and visible sediment for 30 seconds after shutdown. We assessed whether to restart the motor separately from whether the batch met the final mixing criterion.</p>
+<p><a class="photo" href="../assets/inductrl-bench.jpg"><img src="../assets/inductrl-bench.jpg" alt="InduCTRL mixing rig"></a></p>
+<h2>Instrumentation and control</h2>
+<p>I reviewed specifications for the 24 V DC motor and driver and connected the impeller and relay. When readings stayed constant despite visible changes, I checked the ADAM-3600 input, power and connections, then replaced the faulty sensor.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Function</th>
+<th>Prototype implementation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Measurement</td>
+<td>ADAM-3600 AI_0 for SEN0189 turbidity voltage, ESP32 for temperature and INA226 for motor power</td>
+</tr>
+<tr>
+<td>Monitoring</td>
+<td>MIC-711D with EdgeLink and Modbus TCP for local monitoring and CSV logging</td>
+</tr>
+<tr>
+<td>Actuation</td>
+<td>ADAM-3600 DO_0 switched a relay connected to the DMA-50-SD motor driver</td>
+</tr>
+</tbody></table></div>
+<details><summary>Prototype and control hardware</summary>
+
+<p><a class="photo" href="../assets/mixer.jpg"><img src="../assets/mixer.jpg" alt="Mixer assembly"></a></p>
+</details>
+
+<h3>Interpreting the mixing index</h3>
+<p>The prototype weighted turbidity stability at 60% and power stability at 40%, with a temperature correction to minimum mixing time. The <strong>36%</strong> on the dashboard describes signal stability. Particle uniformity requires separate measurement.</p>
+<p><a class="photo" href="../assets/inductrl-monitor.png"><img src="../assets/inductrl-monitor.png" alt="Live motor power, turbidity voltage and temperature"></a></p>
+<p>In nine separate trials with undisclosed powder loads, six runs ended automatically, two reached the restart limit and one ended manually. An automatic stop alone does not establish dispersion quality.</p>
+<h2>Comparing controller and operator timing</h2>
+<p>Our team reviewed <strong>8,014 rows from 11 runs</strong> recorded on December 13. The controller considered restarting after 4 seconds and decided at 10 seconds. The median time to an operator restart was <strong>49 seconds</strong>.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Observation</th>
+<th>Implication</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>51 of 55 restarts occurred after 10 seconds</td>
+<td>Compare decisions at matched times within the 4–10 second window.</td>
+</tr>
+<tr>
+<td>In 54 of 55 intervals, the initial and final two-second voltage means differed by at most 0.02 V</td>
+<td>Evaluate slope and variability alongside voltage change.</td>
+</tr>
+<tr>
+<td>98.3% of recorded intervals were 1 second despite a nominal 0.5-second setting</td>
+<td>Define windows using timestamps.</td>
+</tr>
+</tbody></table></div>
+<h2>Offline classification of wait and restart decisions</h2>
+<p>After filtering, 31 stationary intervals yielded 31 restart examples and 31 inferred wait examples. We used recorded restart times. We inferred waiting from timing, with 30 of 31 examples at 10 seconds. We held out one complete run at a time for evaluation.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Model</th>
+<th align="right">Correct</th>
+<th align="right">Accuracy</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Logistic regression with signed and absolute voltage change</td>
+<td align="right">34/62</td>
+<td align="right">54.8%</td>
+</tr>
+<tr>
+<td>Logistic regression with seven turbidity features</td>
+<td align="right">38/62</td>
+<td align="right">61.3%</td>
+</tr>
+<tr>
+<td>Gaussian kernel ridge regression with seven features</td>
+<td align="right">41/62</td>
+<td align="right">66.1%</td>
+</tr>
+</tbody></table></div>
+<details><summary>Accuracy and coverage by distance from the decision boundary</summary>
+
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Minimum percentile</th>
+<th align="right">Coverage</th>
+<th align="right">Deferred</th>
+<th align="right">Correct</th>
+<th align="right">Accuracy</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>All cases</td>
+<td align="right">100%</td>
+<td align="right">0</td>
+<td align="right">41/62</td>
+<td align="right">66.1%</td>
+</tr>
+<tr>
+<td>25th</td>
+<td align="right">72.6%</td>
+<td align="right">17</td>
+<td align="right">33/45</td>
+<td align="right">73.3%</td>
+</tr>
+<tr>
+<td>50th</td>
+<td align="right">54.8%</td>
+<td align="right">28</td>
+<td align="right">25/34</td>
+<td align="right">73.5%</td>
+</tr>
+<tr>
+<td>75th</td>
+<td align="right">27.4%</td>
+<td align="right">45</td>
+<td align="right">15/17</td>
+<td align="right">88.2%</td>
+</tr>
+</tbody></table></div>
+</details>
+
+<h2>Further validation</h2>
+<p>A follow-up study would record explicit wait and restart choices at matched times and test a three-input model using signed voltage change, absolute change and deviation from a formulation reference. Deployment on the MIC-711D remains unverified.</p>
+<p>To compare fixed-time, rule-based and learned control, we would first match batches for visible sediment at the same observation time. We would then compare motor runtime including restarts, total elapsed time and motor energy in Wh.</p>
+<p><span id="poster"></span></p>
+<h2>Advantech AIoT InnoWorks 2026</h2>
+<p>The poster’s <strong>88.2%</strong> applies to the 17 selected examples (27.4% coverage), with 45 deferred. Accuracy across all 62 examples was <strong>66.1%</strong>. Neither figure measures autonomous batch completion.</p>
+<p><a class="photo" href="../assets/inductrl-poster.jpg"><img src="../assets/inductrl-poster.jpg" alt="InduCTRL project poster"></a></p>
+</article>
+<nav><a href="../index.html#projects">← Projects</a><a href="./flotation.html">Next · Battery Recycling · Capstone →</a></nav>
+</main></body></html>

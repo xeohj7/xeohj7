@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Battery capacity loss under repeated charging pulses | Hyungju Seo</title><link rel="stylesheet" href="../portfolio.css"><script defer src="../viewer.js"></script></head>
+<body><main><a href="../index.html" aria-label="Hyungju Seo home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 212" width="960" height="212" role="img" aria-label="Materials engineering">
+<defs><pattern id="p" width="60" height="104" patternUnits="userSpaceOnUse"><path d="M0 0L30 17V52L0 69M30 17L60 0M30 52L60 69M0 69V104" fill="none" stroke="#293543" stroke-width="1.5"/><g fill="#6e91a4"><circle cx="30" cy="17" r="4"/><circle cx="30" cy="52" r="4"/></g></pattern><linearGradient id="g"><stop offset=".5" stop-color="#0d1117"/><stop offset="1" stop-color="#0d1117" stop-opacity="0"/></linearGradient></defs>
+<rect width="960" height="212" rx="16" fill="#0d1117"/><rect x="480" y="0" width="480" height="212" rx="16" fill="url(#p)"/><rect width="960" height="212" rx="16" fill="url(#g)"/>
+<path d="M750 69L780 52L810 69V104L780 121L750 104Z" fill="#77e4b024" stroke="#77e4b0" stroke-width="3"/><circle cx="780" cy="52" r="7" fill="#77e4b0"/>
+<text x="44" y="57" fill="#77e4b0" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-weight="650" font-size="16" letter-spacing="3">LAB NOTES</text>
+<text x="41" y="124" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-weight="700" font-size="54" letter-spacing="-2" fill="#eef3f8">Materials Engineering</text>
+<text x="45" y="171" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="23" fill="#a4b1c1">Battery cells · Thin films · Process control</text></svg></a>
+<nav><a href="../index.html#projects">← Projects</a><a href="../index.html">Hyungju Seo</a></nav>
+<article><header><div class="meta"><b>Regenerative Braking · EVolve</b><span>Sep–Dec 2025</span></div><h1>Battery capacity loss under repeated charging pulses</h1></header>
+<p><strong>Alpha Project · EVolve</strong> · I reviewed regenerative braking technologies and analyzed potential battery stress factors.</p>
+<p><a href="#poster">View the research poster</a></p>
+<h2>Simulating regenerative braking</h2>
+<p>We investigated how the magnitude and frequency of charging pulses during discharge relate to capacity loss. We brought Samsung SDI INR21700-50E cells from 100% to 50% state of charge, then applied pulses during discharge from 50% to 20%. Each cycle ended with a recharge to 50%. The baseline rate was 0.5C. We ran 30 cycles and measured discharge capacity every ten cycles.</p>
+<h2>Capacity by pulse condition</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Pulse</th>
+<th>Count and spacing</th>
+<th align="right">Cycle 10 (Ah)</th>
+<th align="right">Cycle 20 (Ah)</th>
+<th align="right">Cycle 30 (Ah)</th>
+<th align="right">Loss, cycles 10–30</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>None</td>
+<td>Control</td>
+<td align="right">4.8900</td>
+<td align="right">4.8887</td>
+<td align="right">4.8789</td>
+<td align="right">11.1 mAh</td>
+</tr>
+<tr>
+<td>1C for 5 s</td>
+<td>45 at 58 s</td>
+<td align="right">4.8870</td>
+<td align="right">4.8788</td>
+<td align="right">4.8729</td>
+<td align="right"><strong>14.1 mAh</strong></td>
+</tr>
+<tr>
+<td>2C for 10 s</td>
+<td>45 at 58 s</td>
+<td align="right">4.8846</td>
+<td align="right">4.8811</td>
+<td align="right">4.8726</td>
+<td align="right">12.0 mAh</td>
+</tr>
+<tr>
+<td>2C for 10 s</td>
+<td>30 at 82 s</td>
+<td align="right">4.8805</td>
+<td align="right">4.8709</td>
+<td align="right">4.8741</td>
+<td align="right">6.4 mAh</td>
+</tr>
+</tbody></table></div>
+<p>At 2C for 10 seconds, the 45-pulse group lost <strong>5.6 mAh more</strong> than the 30-pulse group. At 45 pulses, the 1C group lost 2.1 mAh more than the 2C group. Our team proposed tracking braking frequency alongside peak charging current in the battery management system.</p>
+<h2>Limits of the comparison</h2>
+<p>Changing pulse count also changed cumulative charge. The 30-pulse group showed a small recovery at cycle 30. Isolating frequency would require matching total charge, recording actual current and repeating the experiment across multiple cells.</p>
+<p><span id="poster"></span></p>
+<h2>EVolve research poster</h2>
+<p><a class="photo" href="../assets/alpha.png"><img src="../assets/alpha.png" alt="Test design and capacity results"></a></p>
+</article>
+<nav><a href="../index.html#projects">← Projects</a><a href="./dft.html">Next · Halide Solid Electrolytes · DFT →</a></nav>
+</main></body></html>

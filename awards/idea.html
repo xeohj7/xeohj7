@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Campus waste collection routes based on bin fill levels | Hyungju Seo</title><link rel="stylesheet" href="../portfolio.css"><script defer src="../viewer.js"></script></head>
+<body><main><a href="../index.html" aria-label="Hyungju Seo home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 212" width="960" height="212" role="img" aria-label="Materials engineering">
+<defs><pattern id="p" width="60" height="104" patternUnits="userSpaceOnUse"><path d="M0 0L30 17V52L0 69M30 17L60 0M30 52L60 69M0 69V104" fill="none" stroke="#293543" stroke-width="1.5"/><g fill="#6e91a4"><circle cx="30" cy="17" r="4"/><circle cx="30" cy="52" r="4"/></g></pattern><linearGradient id="g"><stop offset=".5" stop-color="#0d1117"/><stop offset="1" stop-color="#0d1117" stop-opacity="0"/></linearGradient></defs>
+<rect width="960" height="212" rx="16" fill="#0d1117"/><rect x="480" y="0" width="480" height="212" rx="16" fill="url(#p)"/><rect width="960" height="212" rx="16" fill="url(#g)"/>
+<path d="M750 69L780 52L810 69V104L780 121L750 104Z" fill="#77e4b024" stroke="#77e4b0" stroke-width="3"/><circle cx="780" cy="52" r="7" fill="#77e4b0"/>
+<text x="44" y="57" fill="#77e4b0" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-weight="650" font-size="16" letter-spacing="3">LAB NOTES</text>
+<text x="41" y="124" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-weight="700" font-size="54" letter-spacing="-2" fill="#eef3f8">Materials Engineering</text>
+<text x="45" y="171" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="23" fill="#a4b1c1">Battery cells · Thin films · Process control</text></svg></a>
+<nav><a href="../index.html#awards">← Awards</a><a href="../index.html">Hyungju Seo</a></nav>
+<article><header><div class="meta"><b>Cl In Duck · Silver Award</b><span>2 Jul 2026</span></div><h1>Campus waste collection routes based on bin fill levels</h1></header>
+<p><strong>Engineering Education Innovation Center Idea Competition</strong> · Cl In Duck</p>
+<p>I connected an ultrasonic sensor to an ESP32 and reviewed the filtering logic and route simulation. The team investigated whether fill-level data could reduce visits to empty bins.</p>
+<h2>From distance readings to collection routes</h2>
+<p>A lid or obstruction can briefly shorten the measured distance. We required <strong>three consecutive readings at or above 85% fill</strong> before marking a bin as full.</p>
+<p>Our proposed routing model also estimated when each bin would fill based on its current level and rate of change. It selected bins likely to fill during the collection round before calculating the visit order.</p>
+<p><a class="photo" href="../assets/logic.png"><img src="../assets/logic.png" alt="Fill-level prediction and sensor filtering"></a></p>
+<h2>Simulation results</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Metric</th>
+<th align="right">Fixed route</th>
+<th align="right">Selective collection</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Stops</td>
+<td align="right">100</td>
+<td align="right">24 on average</td>
+</tr>
+<tr>
+<td>Distance</td>
+<td align="right">8.42 km</td>
+<td align="right">4.11 km</td>
+</tr>
+<tr>
+<td>Estimated time</td>
+<td align="right">4 hours</td>
+<td align="right">2 hours</td>
+</tr>
+</tbody></table></div>
+<p>The simulation reduced stops by 76% and distance by 51.2% across 100 simulated locations. Field performance remains unverified.</p>
+<p><a class="photo" href="../assets/dashboard.png"><img src="../assets/dashboard.png" alt="Routing dashboard"></a></p>
+<p><a class="photo" href="../assets/route.png"><img src="../assets/route.png" alt="Example route"></a></p>
+<p><em>Source: 2026 Cl In Duck competition presentation.</em></p>
+</article>
+<nav><a href="../index.html#awards">← Awards</a><a href="./sbrc.html">Next · COSS Battery Club · Excellence Award →</a></nav>
+</main></body></html>
