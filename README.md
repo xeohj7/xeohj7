@@ -1,5 +1,7 @@
 ![Materials Engineering · Battery cells, thin films and process control](./materials-lab-notes.svg)
 
+<img align="right" width="154" alt="프로필 사진" src="./assets/profile-portrait.jpg">
+
 ### About Me
 
 신소재공학을 전공하며 배터리 셀을 만들고 전극의 변화를 분석했습니다.  
