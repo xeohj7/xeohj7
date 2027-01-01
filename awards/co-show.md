@@ -6,6 +6,16 @@
 
 **My role** · I fabricated electrodes, designed the pack layout in AutoCAD, wired the cells in parallel and managed the team’s budget.
 
+## Key results
+
+| Metric | Result |
+|---|---|
+| Award | Busan Mayor’s Award |
+| Pouch-cell capacity | ≈380 mAh per cell |
+| Cells in parallel | 2 → 4 |
+| Robot runtime | ≈60 minutes with the revised pack |
+| Dry coating thickness | 30–31 µm per face across six samples on October 2 and 10 |
+
 ## Designing for a fixed battery compartment
 
 The competition evaluated capacity relative to pack size. Each pouch cell provided approximately 380 mAh. Adding cells left less space for the tabs, protection board and connector, so I mapped the cell positions and wire routing together in AutoCAD.
