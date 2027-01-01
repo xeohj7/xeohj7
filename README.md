@@ -27,7 +27,7 @@ Minor in Secondary Battery Engineering
 <p><a href="./projects/feet-lab.md"><strong>FEET Lab · Inha University</strong></a><br><em>Undergraduate Research Intern</em> · Mar–Jul 2024<br>CVD growth and Raman analysis of MoS₂ thin films.</p>
 <h3>Awards</h3>
 <p><a href="./awards/co-show.md"><strong>CO-SHOW · Busan Mayor’s Award</strong></a> &nbsp;<sub>2025</sub><br>Pouch-cell layout and wiring for a humanoid robot</p>
-<p><a href="./awards/mini-car.md"><strong>Mini Car Battery Challenge · 2nd Place</strong></a> &nbsp;<sub>2025</sub><br>Folding and winding double-sided electrodes in coin cells</p>
+<p><a href="./awards/mini-car.md"><strong>Mini Car Battery Challenge · 2nd Place</strong></a> &nbsp;<sub>2025</sub><br>Zigzag folding of double-sided electrodes for coin cells</p>
 <p><a href="./awards/hong-kong.md"><strong>Hong Kong Global Project · 1st Place</strong></a> &nbsp;<sub>2026</sub><br>Electrode contact and interfacial reactions in solid-state batteries</p>
 <p><a href="./awards/idea.md"><strong>Cl In Duck · Silver Award</strong></a> &nbsp;<sub>2026</sub><br>Campus waste collection routes based on bin fill levels</p>
 <p><a href="./awards/sbrc.md"><strong>COSS Battery Club · Excellence Award</strong></a> &nbsp;<sub>2026</sub><br>Materials procurement and experiment planning for SBRC</p>

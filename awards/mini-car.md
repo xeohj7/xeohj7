@@ -1,6 +1,6 @@
 [Profile](../README.md)　/　[Awards](../AWARDS.md)
 
-# Folding and winding double-sided electrodes in coin cells
+# Zigzag folding of double-sided electrodes for coin cells
 
 > **Mini Car Battery Challenge · 2nd Place** · 7 Nov 2025
 
@@ -28,15 +28,17 @@ The narrower gap produced a thicker NCA coating after the first drying step. Sol
 |:---|:---|
 | ![Fresh NCA coating](../assets/mini-nca.jpg) | ![Coating trials](../assets/mini-trials.jpg) |
 
-## Switching from folding to winding
+## Zigzag folding for 2016-size coin cells
 
-Repeated short circuits led me to examine alignment at the folds. Three electrodes and two separators could shift relative to each other at each bend. I switched to winding to keep both coated faces aligned with the opposing electrodes.
+To fit a long electrode strip inside a 2016-size coin cell, we folded it back and forth in a zigzag pattern. I tracked the thickness of the folded stack because the coating thickness alone could not tell us whether the assembly would fit. Our October 9 fabrication log records a thickness of 1.6 mm after ten folds.
 
-I programmed one cycle at 0.1C followed by ten at 0.5C over 2.5–4.2 V. The wound cells delivered **20–25 mAh** in a separate test.
+![Folded NCM electrode samples arranged in a labeled tray](../assets/mini-folded.jpg)
+
+*Folded NCM electrode samples labeled by strip length, November 2025.*
 
 ## Four prototype tests
 
-The November 5 records show first-discharge capacities of 10.28–13.10 mAh. I read the discharge column in mAh. The plot axes show specific capacity in mAh/g. The records do not identify the assembly method, so I excluded these cells from the folding and winding comparison.
+The November 5 records show first-discharge capacities of 10.28–13.10 mAh. These values come from the discharge capacity column (mAh). The horizontal axes show capacity per unit mass (mAh/g).
 
 | 3-2 · 11.58 mAh | 3-3 · 12.25 mAh |
 |:---|:---|
@@ -46,7 +48,7 @@ The November 5 records show first-discharge capacities of 10.28–13.10 mAh. I r
 
 ## Folded-cell module
 
-Our poster reports an average measured capacity of **10.5 mAh per folded cell** and a projected **42 mAh** for four cells in parallel. Fabrication conditions varied between trials, so the capacity difference cannot be attributed to winding alone.
+Our poster reports an average measured capacity of **10.5 mAh per folded cell** and a projected **42 mAh** for four cells in parallel.
 
 ![Team poster on folded coin cells](../assets/mini.png)
 
