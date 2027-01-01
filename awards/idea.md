@@ -34,4 +34,4 @@ The simulation reduced stops by 76% and distance by 51.2% across 100 simulated l
 
 ---
 
-[Awards](../AWARDS.md)　·　[Next — Hong Kong Global Project · 1st Place](../awards/hong-kong.md)
+[Awards](../AWARDS.md)　·　[Next — COSS Battery Club · Excellence Award](./sbrc.md)

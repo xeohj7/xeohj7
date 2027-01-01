@@ -42,4 +42,4 @@ The poster outlines our pretreatment comparison. The figures above come from a s
 
 ---
 
-[Projects](../PROJECTS.md)　·　[Next — InduCTRL · Advantech AIoT InnoWorks](../projects/inductrl.md)
+[Projects](../PROJECTS.md)　·　[Next — NCM Cathodes · SBRC](./ncm-dsc.md)

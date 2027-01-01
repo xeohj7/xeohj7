@@ -37,4 +37,4 @@ The migration pathway and NEB curve at the lower right are from Tongseon Kim and
 
 ---
 
-[Projects](../PROJECTS.md)　·　[Next — Regenerative Braking · EVolve](../projects/alpha.md)
+[Projects](../PROJECTS.md)　·　[Next — Battery Materials Characterization](./characterization.md)

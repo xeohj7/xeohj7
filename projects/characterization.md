@@ -109,4 +109,4 @@ I mounted solid electrodes for XPS and arranged liquid electrolyte vials in inje
 
 ---
 
-[Projects](../PROJECTS.md) · [Next — Sodium-Ion Batteries](./sodium-ion.md)
+[Projects](../PROJECTS.md) · [Next — MC Technology Co., Ltd.](./mc-technology.md)

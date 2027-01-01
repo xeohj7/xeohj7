@@ -48,4 +48,4 @@ The original slurry formulation produced a different viscosity during preparatio
 
 ---
 
-[Awards](../AWARDS.md)　·　[Next — Mini Car Battery Challenge · 2nd Place](../awards/mini-car.md)
+[Awards](../AWARDS.md)　·　[Next — Mini Car Battery Challenge · 2nd Place](./mini-car.md)

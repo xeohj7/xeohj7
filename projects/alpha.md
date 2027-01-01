@@ -34,4 +34,4 @@ Changing pulse count also changed cumulative charge. The 30-pulse group showed a
 
 ---
 
-[Projects](../PROJECTS.md)　·　[Next — NCM Cathodes · SBRC](../projects/ncm-dsc.md)
+[Projects](../PROJECTS.md)　·　[Next — Halide Solid Electrolytes · DFT](./dft.md)

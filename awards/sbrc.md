@@ -18,4 +18,4 @@ When early cells underperformed, my initial review left teammates waiting for in
 
 ---
 
-[Awards](../AWARDS.md)　·　[Next — CO-SHOW · Busan Mayor’s Award](../awards/co-show.md)
+[Awards](../AWARDS.md)　·　[Next — CO-SHOW · Busan Mayor’s Award](./co-show.md)

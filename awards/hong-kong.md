@@ -22,4 +22,4 @@ I presented the findings alongside examples from electrode fabrication. Our proj
 
 ---
 
-[Awards](../AWARDS.md)　·　[Next — COSS Battery Club · Excellence Award](../awards/sbrc.md)
+[Awards](../AWARDS.md)　·　[Next — Cl In Duck · Silver Award](./idea.md)

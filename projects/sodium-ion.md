@@ -50,4 +50,4 @@ The initial study included 0%, 50% and 100% state of charge. I would repeat G2 a
 
 ---
 
-[Projects](../PROJECTS.md)　·　[Next — Halide Solid Electrolytes · DFT](../projects/dft.md)
+[Projects](../PROJECTS.md)　·　[Next — InduCTRL · Advantech AIoT InnoWorks](./inductrl.md)

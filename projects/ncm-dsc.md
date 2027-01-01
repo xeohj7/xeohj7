@@ -36,4 +36,4 @@ We proposed measuring stabilized capacity after initial cycling and using cumula
 
 ---
 
-[Projects](../PROJECTS.md)　·　[Next — Lithium Metal · ET Lab](../projects/et-lab.md)
+[Projects](../PROJECTS.md)　·　[Next — Regenerative Braking · EVolve](./alpha.md)

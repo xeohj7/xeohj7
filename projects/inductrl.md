@@ -86,4 +86,4 @@ The poster’s **88.2%** applies to the 17 selected examples (27.4% coverage), w
 
 ---
 
-[Projects](../PROJECTS.md)　·　[Next — MC Technology](./mc-technology.md)
+[Projects](../PROJECTS.md)　·　[Next — Battery Recycling · Capstone](./flotation.md)

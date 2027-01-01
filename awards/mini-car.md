@@ -52,4 +52,4 @@ Our poster reports an average measured capacity of **10.5 mAh per folded cell** 
 
 ---
 
-[Awards](../AWARDS.md)　·　[Next — Cl In Duck · Silver Award](../awards/idea.md)
+[Awards](../AWARDS.md)　·　[Next — Hong Kong Global Project · 1st Place](./hong-kong.md)

@@ -24,4 +24,4 @@ The growth observations supported further process adjustments. Establishing a ph
 
 ---
 
-[Projects](../PROJECTS.md)　·　[Next — Battery Recycling · Capstone](../projects/flotation.md)
+[Projects](../PROJECTS.md)　·　[Next — Sodium-Ion Batteries · Industry Project](./sodium-ion.md)

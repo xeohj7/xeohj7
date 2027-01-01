@@ -20,4 +20,4 @@ A single image captures the combined effects of processing and cycling. To test 
 
 ---
 
-[Projects](../PROJECTS.md)　·　[Next — MoS₂ Thin Films · FEET Lab](../projects/feet-lab.md)
+[Projects](../PROJECTS.md)　·　[Next — FEET Lab · Inha University](./feet-lab.md)

@@ -40,4 +40,4 @@ I supported the team during performance testing and improvements. The team compl
 
 ---
 
-[Projects](../PROJECTS.md) · [Next — Battery Materials Characterization](./characterization.md)
+[Projects](../PROJECTS.md) · [Next — ET Lab · Inha University](./et-lab.md)
