@@ -10,8 +10,8 @@
 <text x="45" y="171" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="23" fill="#a4b1c1">Battery cells · Thin films · Process control</text></svg></a>
 <nav><a href="../index.html#awards">← Awards</a><a href="../index.html">Hyungju Seo</a></nav>
 <article><header><div class="meta"><b>CO-SHOW · Busan Mayor’s Award</b><span>28 Nov 2025</span></div><h1>Pouch-cell layout and wiring for a humanoid robot</h1></header>
-<p class="role"><strong>My role</strong> Electrode fabrication, AutoCAD layout, pack wiring and budget management.</p>
-<p><a href="#robot-demo">Watch the robot demo · 8 sec</a> &nbsp;·&nbsp; <a href="#coating">Electrode fabrication</a></p>
+<p class="role"><strong>My role</strong> I fabricated electrodes, designed the pack layout in AutoCAD, wired the cells in parallel and managed the team’s budget.</p>
+<p><a href="#robot-demo">Watch the robot demo · 8 sec</a> &nbsp;·&nbsp; <a href="#coating">Electrode fabrication</a> &nbsp;·&nbsp; <a href="#pack-assembly">Pack assembly and testing</a></p>
 <h2>Designing for a fixed battery compartment</h2>
 <p>The competition evaluated capacity relative to pack size. Each pouch cell provided approximately 380 mAh. Adding cells left less space for the tabs, protection board and connector, so I mapped the cell positions and wire routing together in AutoCAD.</p>
 <h2 id="coating">Double-sided NCM811 cathode fabrication</h2>
@@ -265,8 +265,9 @@
 </ol>
 </details>
 
-<h2>From startup to standing</h2>
-<p>Our robot powered on but lost power as it stood up. We increased the number of cells in parallel from two to four and rerouted the wiring. I checked the assembled pack against the drawing and inspected the terminals with the team.</p>
+<h2 id="pack-assembly">Parallel cell assembly and PCB integration</h2>
+<p>I wired the pouch cells in parallel using the tab positions and wire routes I had mapped in AutoCAD. We attached the protection circuit board (PCB) and connected the pack to the robot’s power connector. I checked the wiring against the drawing and inspected the terminals with my teammates.</p>
+<p>We used a bench power supply to charge the pack at low current, followed by a constant-voltage (CV) phase.</p>
 <div class="scroll"><table class="gallery">
 <thead>
 <tr>
@@ -296,6 +297,10 @@
 <p>Packaging and wiring differed between the two measurements, so these values cannot isolate the effect of a design change.</p>
 </details>
 
+<h2 id="standing-test">Why the robot lost power while standing up</h2>
+<p>The robot powered on but lost power as it tried to stand. We suspected that insufficient pressure during assembly had left the lithium metal in poor contact with the electrode. We could not confirm this mechanism from the start-up test alone.</p>
+<p>For the next prototype, we used graphite together with lithium metal. We also increased the number of cells connected in parallel from two to four and rerouted the wiring.</p>
+
 <h2 id="robot-demo">Robot test</h2>
 <figure style="margin:20px auto;max-width:504px">
 <video controls playsinline muted preload="metadata" poster="../assets/coshow-robot-demo.jpg" width="504" height="420" style="display:block;width:100%;height:auto;border-radius:10px;background:#080c11" aria-label="Our humanoid robot moves its arms on stage during the 2025 CO-SHOW competition.">
@@ -316,7 +321,7 @@
 <td align="left"><a class="photo" href="../assets/coshow-robot.jpg"><img src="../assets/coshow-robot.jpg" alt="Standing test"></a></td>
 </tr>
 </tbody></table></div>
-<p>The revised pack powered the robot for <strong>about one hour</strong>. Because we changed the parallel configuration and wiring together, the test could not isolate their individual effects.</p>
+<p>The revised pack powered the robot for <strong>about one hour</strong>. Because the electrode composition, cell count and wiring all changed, we could not determine how much each change contributed to the result.</p>
 </article>
 <nav><a href="../index.html#awards">← Awards</a><a href="./mini-car.html">Next · Mini Car Battery Challenge · 2nd Place →</a></nav>
 </main></body></html>

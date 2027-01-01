@@ -4,7 +4,7 @@
 
 > **CO-SHOW · Busan Mayor’s Award** · 28 Nov 2025
 
-**My role** · Electrode fabrication, AutoCAD layout, pack wiring and budget management.
+**My role** · I fabricated electrodes, designed the pack layout in AutoCAD, wired the cells in parallel and managed the team’s budget.
 
 ## Designing for a fixed battery compartment
 
@@ -88,9 +88,11 @@ The listed masses give 4.445 g of solids in 8.343 g of slurry, or 53.3 wt% solid
 
 </details>
 
-## From startup to standing
+## Parallel cell assembly and PCB integration
 
-Our robot powered on but lost power as it stood up. We increased the number of cells in parallel from two to four and rerouted the wiring. I checked the assembled pack against the drawing and inspected the terminals with the team.
+I wired the pouch cells in parallel using the tab positions and wire routes I had mapped in AutoCAD. We attached the protection circuit board (PCB) and connected the pack to the robot’s power connector. I checked the wiring against the drawing and inspected the terminals with my teammates.
+
+We used a bench power supply to charge the pack at low current, followed by a constant-voltage (CV) phase.
 
 | Cell tabs and wiring | Protection board and connector |
 |:---|:---|
@@ -106,6 +108,12 @@ Packaging and wiring differed between the two measurements, so these values cann
 
 </details>
 
+## Why the robot lost power while standing up
+
+The robot powered on but lost power as it tried to stand. We suspected that insufficient pressure during assembly had left the lithium metal in poor contact with the electrode. We could not confirm this mechanism from the start-up test alone.
+
+For the next prototype, we used graphite together with lithium metal. We also increased the number of cells connected in parallel from two to four and rerouted the wiring.
+
 ## Robot test
 
 [![Our humanoid robot moves its arms on stage during the 2025 CO-SHOW competition.](../assets/coshow-robot-demo.jpg)](https://xeohj7.github.io/xeohj7/awards/co-show.html#robot-demo)
@@ -116,7 +124,7 @@ Packaging and wiring differed between the two measurements, so these values cann
 |:---|:---|
 | ![Terminal check](../assets/coshow-probe.jpg) | ![Standing test](../assets/coshow-robot.jpg) |
 
-The revised pack powered the robot for **about one hour**. Because we changed the parallel configuration and wiring together, the test could not isolate their individual effects.
+The revised pack powered the robot for **about one hour**. Because the electrode composition, cell count and wiring all changed, we could not determine how much each change contributed to the result.
 
 ---
 
