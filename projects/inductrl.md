@@ -1,94 +1,89 @@
-[학부](../README.md)　/　[프로젝트](../PROJECTS.md)　/　공정 제어
+[Profile](../README.md)　/　[Projects](../PROJECTS.md)
 
-# InduCTRL · 탁도와 모터 전력을 이용한 자동 교반기
+# Mixing control using turbidity and motor power
 
-**2026 어드밴텍 AIoT InnoWorks**　·　2026.09–12  
-**담당**　교반 실험 설계, 모터와 센서 연결, 정지 후 탁도와 침전 상태 비교
+> **InduCTRL · Advantech AIoT InnoWorks** · Sep–Dec 2026
 
-[발표 포스터 바로 보기](#poster)　·　[고해상도 이미지 열기](../assets/inductrl-poster.jpg)
+**My role** · Designing mixing trials, connecting the motor and sensors, and comparing turbidity readings with visible settling.
 
-물 1 L에 넣는 탄산칼슘의 양을 0.01–3 g 범위에서 달리하며 교반했습니다. 소량에 맞춘 기준을 그대로 적용하자 투입량이 1 g에 가까워질 때 교반기가 일찍 멈췄습니다. **용기 위쪽의 탁도 신호가 안정돼도 바닥에는 분말이 남아 있었습니다.**
+[View the poster](#poster) · [Full resolution](../assets/inductrl-poster.jpg)
 
-저는 모터를 멈춘 뒤 30초 동안 상부 센서의 전압 변화와 바닥의 침전을 함께 관찰했습니다. 이때부터 팀은 ‘지금 다시 섞어야 하는가’와 ‘혼합을 끝내도 되는가’를 나눠 평가했습니다.
+## Why the mixer stopped early
 
-![탄산칼슘 교반 실험에 사용한 임펠러, 용기와 제어 장치](../assets/inductrl-bench.jpg)
+We varied calcium carbonate loading from 0.01 to 3 g in 1 L of water. As the loading approached 1 g, a stopping rule tuned for smaller doses stopped the motor too soon. The upper sensor reading stabilized even when powder remained on the bottom.
 
-## 센서 계측과 모터 제어 구조
+I monitored the sensor voltage and visible sediment for 30 seconds after shutdown. We assessed whether to restart the motor separately from whether the batch met the final mixing criterion.
 
-저는 24 V DC 모터와 드라이버의 사양을 검토하고 임펠러와 릴레이를 연결했습니다. 교반 상태가 달라져도 탁도 값이 고정됐을 때는 ADAM-3600에서 입력 신호를 확인하고 전원과 연결 상태를 점검한 뒤 고장 난 센서를 교체했습니다.
+![InduCTRL mixing rig](../assets/inductrl-bench.jpg)
 
-| 단계 | 시제품에서 구현한 기능 |
+## Instrumentation and control
+
+I reviewed specifications for the 24 V DC motor and driver and connected the impeller and relay. When readings stayed constant despite visible changes, I checked the ADAM-3600 input, power and connections, then replaced the faulty sensor.
+
+| Function | Prototype implementation |
 |---|---|
-| 측정 | ADAM-3600의 AI_0에서 상부 탁도 센서(SEN0189)의 전압을 읽고, ESP32로 온도를, INA226으로 모터 전력을 측정했습니다. |
-| 판단과 기록 | 현장 컴퓨터 MIC-711D는 EdgeLink와 Modbus TCP로 데이터를 주고받으며 측정값과 모터 상태를 화면에 표시하고 CSV로 저장했습니다. |
-| 모터 제어 | ADAM-3600의 DO_0 출력으로 릴레이를 전환해 DMA-50-SD 드라이버에 연결한 모터를 켜고 껐습니다. |
+| Measurement | ADAM-3600 AI_0 for SEN0189 turbidity voltage, ESP32 for temperature and INA226 for motor power |
+| Monitoring | MIC-711D with EdgeLink and Modbus TCP for local monitoring and CSV logging |
+| Actuation | ADAM-3600 DO_0 switched a relay connected to the DMA-50-SD motor driver |
 
-<details>
-<summary>교반기와 제어 장치 조립 사진</summary>
+<details><summary>Prototype and control hardware</summary>
 
-![자동 교반기 시제품](../assets/mixer.jpg)
+![Mixer assembly](../assets/mixer.jpg)
 
 </details>
 
-### 혼합 지수의 산출 기준과 해석
+### Interpreting the mixing index
 
-시제품은 탁도 신호의 안정성에 60%, 모터 전력의 안정성에 40%의 가중치를 두고, 초기 온도에 따라 최소 교반 시간을 조정했습니다. 이 가중치는 초기 설정값입니다. 화면에 표시된 **36%는 두 신호가 얼마나 안정적인지를 나타내며, 입자가 고르게 분산된 비율은 별도로 측정해야 합니다.**
+The prototype weighted turbidity stability at 60% and power stability at 40%, with a temperature correction to minimum mixing time. The **36%** on the dashboard describes signal stability. Particle uniformity requires separate measurement.
 
-![혼합 지수 36%, 모터 전력 5.64 W, 상부 탁도 전압 1.50 V, 온도 18.8 °C를 표시한 대시보드](../assets/inductrl-monitor.png)
+![Live motor power, turbidity voltage and temperature](../assets/inductrl-monitor.png)
 
-투입량을 제어기에 알려주지 않은 별도 시험 9회 중 **6회는 자동 종료**했고, 2회는 재교반 한도에 도달했으며 1회는 작업자가 직접 종료했습니다. 자동 종료 횟수는 제어기가 운전을 마친 횟수입니다. 분산 품질을 평가하려면 같은 시점에 바닥의 침전 여부도 확인해야 합니다.
+In nine separate trials with undisclosed powder loads, six runs ended automatically, two reached the restart limit and one ended manually. An automatic stop alone does not establish dispersion quality.
 
-## 제어기 판단 시점과 작업자 재가동 시점의 차이
+## Comparing controller and operator timing
 
-팀은 12월 13일에 기록한 **11회 운전, 8,014행**의 데이터를 검토했습니다. 제어기는 정지 4초 뒤부터 재가동을 검토해 10초에 결정을 내리도록 설정돼 있었습니다. 반면 작업자가 다시 모터를 켜기까지 걸린 시간의 중앙값은 **49초**였습니다.
+Our team reviewed **8,014 rows from 11 runs** recorded on December 13. The controller considered restarting after 4 seconds and decided at 10 seconds. The median time to an operator restart was **49 seconds**.
 
-| 운전 기록에서 확인한 사실 | 다음 실험에 반영할 내용 |
+| Observation | Implication |
 |---|---|
-| 정지·재가동 55쌍 중 **51쌍**은 정지 후 10초가 지나서 재가동했습니다. | 정지 후 4–10초 사이에 작업자와 제어기가 같은 시점의 신호를 보고 판단하도록 합니다. |
-| 정지 직후 2초와 재가동 직전 2초의 평균 전압 차이는 **55쌍 중 54쌍에서 절댓값이 0.02 V 이하**였습니다. | 전압 변화량 외에 변화 방향과 기울기, 신호의 흔들림도 비교합니다. |
-| 수집 주기 설정은 0.5초였지만 실제 기록 간격의 **98.3%가 1초**였습니다. | 각 구간의 평균을 계산할 때 기록된 시각을 기준으로 2초 구간을 정합니다. |
+| 51 of 55 restarts occurred after 10 seconds | Compare decisions at matched times within the 4–10 second window. |
+| In 54 of 55 intervals, the initial and final two-second voltage means differed by at most 0.02 V | Evaluate slope and variability alongside voltage change. |
+| 98.3% of recorded intervals were 1 second despite a nominal 0.5-second setting | Define windows using timestamps. |
 
-## 정지 구간의 탁도 신호를 이용한 대기·재가동 분류
+## Offline classification of wait and restart decisions
 
-팀은 모터가 정지해 있음을 확인할 수 있고 측정값이 충분한 31개 구간에서 대기와 재가동 사례를 하나씩 뽑았습니다. 재가동은 실제 모터 기록을 사용했고, **대기는 작업자의 선택을 직접 기록하지 않아 시점으로 추정**했습니다. 31개 대기 사례 중 30개가 정지 후 10초에 해당했습니다.
+After filtering, 31 stationary intervals yielded 31 restart examples and 31 inferred wait examples. We used recorded restart times. We inferred waiting from timing, with 30 of 31 examples at 10 seconds. We held out one complete run at a time for evaluation.
 
-같은 운전의 데이터가 학습과 평가에 섞이지 않도록 11회 중 한 회씩을 번갈아 평가에 사용했습니다.
-
-| 오프라인 예비 평가 | 맞힌 사례 | 분류 정확도 |
+| Model | Correct | Accuracy |
 |---|---:|---:|
-| 로지스틱 회귀 · 전압 변화량과 절댓값 | 34 / 62 | 54.8% |
-| 로지스틱 회귀 · 기울기와 표준편차 등을 포함한 7개 특성 | 38 / 62 | 61.3% |
-| 가우시안 커널 릿지 회귀(KRR) · 같은 7개 특성 | **41 / 62** | **66.1%** |
+| Logistic regression with signed and absolute voltage change | 34/62 | 54.8% |
+| Logistic regression with seven turbidity features | 38/62 | 61.3% |
+| Gaussian kernel ridge regression with seven features | 41/62 | 66.1% |
 
-판단 경계에서 가장 멀리 떨어진 17건만 분류하면 15건을 맞혔습니다. 이때의 **88.2%**는 전체의 **27.4%**만 판단하고 45건을 보류한 결과입니다. 실제 장비에서 혼합 완료를 판정하는 성능은 아직 검증하지 않았습니다.
+<details><summary>Accuracy and coverage by distance from the decision boundary</summary>
 
-<details>
-<summary>판단을 보류하는 기준에 따른 결과</summary>
-
-| 판단 경계로부터의 거리 | 분류한 비율 | 보류 | 맞힌 사례 | 정확도 |
+| Minimum percentile | Coverage | Deferred | Correct | Accuracy |
 |---|---:|---:|---:|---:|
-| 제한 없음 | 100% | 0건 | 41 / 62 | 66.1% |
-| 25백분위 이상 | 72.6% | 17건 | 33 / 45 | 73.3% |
-| 50백분위 이상 | 54.8% | 28건 | 25 / 34 | 73.5% |
-| 75백분위 이상 | 27.4% | 45건 | 15 / 17 | 88.2% |
+| All cases | 100% | 0 | 41/62 | 66.1% |
+| 25th | 72.6% | 17 | 33/45 | 73.3% |
+| 50th | 54.8% | 28 | 25/34 | 73.5% |
+| 75th | 27.4% | 45 | 15/17 | 88.2% |
 
 </details>
 
-## 후속 검증 계획
+## Further validation
 
-**재가동 판단**　대기와 재가동을 같은 시간대에 직접 기록해야 모델이 침전 신호와 경과 시간 중 무엇을 구분했는지 확인할 수 있습니다. 팀은 전압 변화의 방향과 크기에 배합별 기준 전압 대비 편차를 더한 3개 입력 모델을 제안했습니다. 이 모델의 성능 평가와 MIC-711D 탑재는 후속 과제입니다.
+A follow-up study would record explicit wait and restart choices at matched times and test a three-input model using signed voltage change, absolute change and deviation from a formulation reference. Deployment on the MIC-711D remains unverified.
 
-**공정 성능**　고정 시간 운전과 센서 기반 제어, 학습 모델 제어를 비교할 때는 동일한 관찰 시점에 바닥에 침전이 보이지 않는 배치끼리 비교할 계획입니다. 재교반을 포함한 모터 가동 시간, 대기까지 포함한 총 공정 시간, 모터 소비전력량(Wh)을 구분해야 실제 절감 효과를 평가할 수 있습니다.
+To compare fixed-time, rule-based and learned control, we would first match batches for visible sediment at the same observation time. We would then compare motor runtime including restarts, total elapsed time and motor energy in Wh.
 
 <a name="poster"></a>
-## 2026 어드밴텍 AIoT InnoWorks 발표 포스터
+## Advantech AIoT InnoWorks 2026
 
-**공정상태 기반 자율 교반 및 운전 최적화 시스템**　·　[크게 보기 ↗](../assets/inductrl-poster.jpg)
+The poster’s **88.2%** applies to the 17 selected examples (27.4% coverage), with 45 deferred. Accuracy across all 62 examples was **66.1%**. Neither figure measures autonomous batch completion.
 
-포스터의 88.2%는 오프라인 예비 평가에서 62건 중 17건을 선별해 15건을 맞힌 결과입니다. 전체 62건의 분류 정확도는 66.1%였습니다.
-
-[![InduCTRL 발표 포스터. 교반기 구성도, 실시간 계측 화면과 대기·재시작 판단 결과](../assets/inductrl-poster.jpg)](../assets/inductrl-poster.jpg)
+[![InduCTRL project poster](../assets/inductrl-poster.jpg)](../assets/inductrl-poster.jpg)
 
 ---
 
-[프로젝트 목록](../PROJECTS.md)　 ·　[다음 활동 — 흑연 음극과 전해질 분석 →](./characterization.md)
+[Projects](../PROJECTS.md)　·　[Next — Materials Characterization](../projects/characterization.md)

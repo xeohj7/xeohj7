@@ -1,57 +1,51 @@
-[학부](../README.md)　/　[수상](../AWARDS.md)
+[Profile](../README.md)　/　[Awards](../AWARDS.md)
 
-# CO-SHOW 로봇용 배터리 팩
+# Pouch-cell layout and wiring for a humanoid robot
 
-> **부산광역시장상**　 ·　2025.11.28
+> **CO-SHOW · Busan Mayor’s Award** · 28 Nov 2025
 
-**담당**　전극 제작 · AutoCAD 도면 작성 · 팩 배선 · 예산 관리
+**My role** · Electrode fabrication, AutoCAD layout, pack wiring and budget management.
 
-## 장착 공간을 고려한 셀 배치와 배선 설계
+## Designing for a fixed battery compartment
 
-평가 기준은 팩 크기 대비 용량이었습니다. 셀 수를 늘리면 배선에 쓸 공간이 줄어들기 때문에, 로봇에 장착할 수 있는 크기를 기준으로 셀 배치와 배선 경로를 함께 그렸습니다. 제작한 파우치 셀의 용량은 한 장당 약 **380 mAh**였습니다.
+The competition evaluated capacity relative to pack size. Each pouch cell provided approximately 380 mAh. Adding cells left less space for the tabs, protection board and connector, so I mapped the cell positions and wire routing together in AutoCAD.
 
-## 슬러리 점도 편차 및 기립 중 전원 차단
+## From startup to standing
 
-| 현장에서 확인한 문제 | 대응 |
-|---|---|
-| 예선과 같은 배합으로 만든 슬러리의 점도가 달라짐 | 고형분 질량 대비 용매량을 약 45%에서 50% 이상으로 조정해 코팅에 적합한 점도를 맞춤 |
-| 시동은 걸리지만 로봇이 일어설 때 전원이 꺼짐 | 팀과 함께 2병렬 구성을 4병렬로 바꾸고 배선 경로를 수정해 팩을 재조립함 |
+Our robot powered on but lost power as it stood up. We increased the number of cells in parallel from two to four and rerouted the wiring. I checked the assembled pack against the drawing and inspected the terminals with the team.
 
-## 배터리 팩 조립 및 단자 점검
+| Cell tabs and wiring | Protection board and connector |
+|:---|:---|
+| ![Cell tabs and wiring](../assets/coshow-0310.jpg) | ![Protection board and connector](../assets/coshow-0309.jpg) |
 
-파우치 셀의 탭과 보호회로, 외부 커넥터가 한정된 공간에 함께 들어가야 했습니다. 저는 도면에서 정한 배선 경로를 실제 팩과 대조하고, 팀과 함께 단자 연결 상태를 확인했습니다.
-
-| 셀 탭과 연결선 | 보호회로와 출력 커넥터 |
-|:---:|:---:|
-| ![파우치 셀 탭 사이의 배선](../assets/coshow-0310.jpg) | ![팩 반대쪽에 부착한 보호회로](../assets/coshow-0309.jpg) |
-
-<details>
-<summary>배선과 커넥터를 포함한 팩 질량 측정 사진 2장</summary>
+<details><summary>Pack mass measurements</summary>
 
 | 30.693 g | 33.966 g |
-|:---:|:---:|
-| ![전자저울 표시값 30693 mg](../assets/coshow-0347.jpg) | ![전자저울 표시값 33966 mg](../assets/coshow-0343.jpg) |
+|:---|:---|
+| ![30.693 g](../assets/coshow-0347.jpg) | ![33.966 g](../assets/coshow-0343.jpg) |
 
-두 사진은 포장과 배선 상태가 서로 달라 각각의 계량값만 기록했습니다.
+Packaging and wiring differed between the two measurements, so these values cannot isolate the effect of a design change.
 
 </details>
 
-## 로봇 기립 동작과 연속 구동 검증
+## Robot test
 
-| 팩 단자 점검 | 로봇 기립 시험 영상 중 한 장면 |
-|:---:|:---:|
-| ![프로브로 팩 단자를 확인하는 모습](../assets/coshow-probe.jpg) | ![배터리 팩을 장착하고 선 로봇](../assets/coshow-robot.jpg) |
-
-수정한 팩으로 **약 1시간** 로봇을 구동했습니다. 처음 문제가 나타난 동작이 일어서기였기 때문에, 시동 직후 전원이 켜지는지와 실제 동작 중 전원이 유지되는지를 구분해 확인했습니다. 셀 구성과 배선을 함께 바꿔 각 변경의 효과를 따로 산출하지는 않았습니다.
-
-## 전극 도포 및 표면 관찰
-
-| 집전체에 도포한 전극 | 제작한 전극 두 장의 표면 |
+| Terminal check | Standing test |
 |:---|:---|
-| ![집전체에 도포한 전극](../assets/coating.jpg) | ![제작한 전극 두 장의 표면](../assets/pair.jpg) |
+| ![Terminal check](../assets/coshow-probe.jpg) | ![Standing test](../assets/coshow-robot.jpg) |
 
-*사진 · SBRC 9월 결과보고서*
+The revised pack powered the robot for **about one hour**. Because we changed the parallel configuration and wiring together, the test could not isolate their individual effects.
+
+## Electrode coating
+
+The original slurry formulation produced a different viscosity during preparation for the final round. We raised the solvent mass from about 45% to at least 50% of the solids mass to restore coating consistency.
+
+| Coated current collector | Electrode surfaces |
+|:---|:---|
+| ![Coated current collector](../assets/coating.jpg) | ![Electrode surfaces](../assets/pair.jpg) |
+
+*Source: SBRC September project report.*
 
 ---
 
-[수상 목록](../AWARDS.md)　 ·　[다음 수상 — 미니카 코인셀 경진대회 →](./mini-car.md)
+[Awards](../AWARDS.md)　·　[Next — Mini Car Battery Challenge · 2nd Place](../awards/mini-car.md)

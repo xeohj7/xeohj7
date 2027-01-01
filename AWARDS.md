@@ -1,31 +1,33 @@
-[← 학부](./README.md)　/　[프로젝트](./PROJECTS.md)　　**수상**
+[Profile](./README.md)　/　[Projects](./PROJECTS.md)　/　[Awards](./AWARDS.md)　/　[Training](./TRAINING.md)
 
-# 학부 수상
+# Awards
 
-## 경진대회 및 글로벌 프로젝트
+## Competitions and international projects
 
 <a name="co-show"></a>
-### [CO-SHOW 로봇용 배터리 팩](./awards/co-show.md)
-**부산광역시장상**　·　2025.11.28
+### [CO-SHOW · Busan Mayor’s Award](./awards/co-show.md)
+Pouch-cell layout and wiring for a humanoid robot  
+28 Nov 2025
 
 <a name="mini-car"></a>
-### [미니카 코인셀 경진대회](./awards/mini-car.md)
-**2위**　·　2025.11.07
+### [Mini Car Battery Challenge · 2nd Place](./awards/mini-car.md)
+Folding and winding double-sided electrodes in coin cells  
+7 Nov 2025
 
 <a name="idea"></a>
-### [공학교육혁신센터 아이디어 경진대회](./awards/idea.md)
-**은상**　·　2026.07.02
+### [Cl In Duck · Silver Award](./awards/idea.md)
+Campus waste collection routes based on bin fill levels  
+2 Jul 2026
 
 <a name="hong-kong"></a>
-### [홍콩 글로벌 프로젝트](./awards/hong-kong.md)
-**1위**　·　2026.01.23
+### [Hong Kong Global Project · 1st Place](./awards/hong-kong.md)
+Electrode contact and interfacial reactions in solid-state batteries  
+23 Jan 2026
 
-## 동아리 수상
+## Student organizations
 
 <a name="sbrc"></a>
-### [COSS 이차전지 동아리 SBRC](./awards/sbrc.md)
-**우수상**　·　2026.01.22
+### [COSS Battery Club · Excellence Award](./awards/sbrc.md)
+Materials procurement and experiment planning for SBRC  
+22 Jan 2026
 
----
-
-[학부 프로젝트 보기](./PROJECTS.md)

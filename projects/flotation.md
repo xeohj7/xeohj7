@@ -1,53 +1,45 @@
-[학부](../README.md)　/　[프로젝트](../PROJECTS.md)　/　졸업 프로젝트
+[Profile](../README.md)　/　[Projects](../PROJECTS.md)
 
-# 폐배터리 음극재 부유선별
+# Graphite recovery from battery black mass by froth flotation
 
-> 탄소 순도 **97.4%** · 회수율 **83.9%**
+> **Battery Recycling · Capstone**
 
-[부유선별 실험 설계 포스터 크게 보기 ↗](../assets/flotation.png)
+**My role** · Preparing samples, collecting flotation products, correcting ICP concentrations for dilution and reviewing expected XRD peaks.
 
-**담당**　전처리 조건별 시료 준비, 부유물·침강물 회수, ICP 농도 환산 및 XRD 자료 검토
+## Pretreatment and graphite separation
 
-## 리튬 선침출 공정과 흑연 분리 특성
+Our feed contained about 45 wt% graphite mixed with NCM cathode material. Residual binder and changes in particle surfaces can affect attachment to air bubbles. We investigated whether pretreatment for lithium pre-leaching influenced subsequent carbon recovery.
 
-흑연과 NCM 계열 양극재가 섞인 폐배터리 블랙파우더를 대상으로 무처리, 열처리, 황화배소 조건을 비교했습니다. 원료 분석에서 흑연 함량은 약 45 wt%였습니다. 부유선별로 얻은 부유물과 침강물을 따로 회수해 여과하고 건조했습니다.
-
-| 예비 실험과 장비 점검 | 조건별 시료 준비 |
+| Preliminary tests | Sample preparation |
 |:---|:---|
-| ![예비 실험과 장비 점검](../assets/bench.jpg) | ![조건별 시료 준비](../assets/sample.jpg) |
+| ![Preliminary tests](../assets/bench.jpg) | ![Sample preparation](../assets/sample.jpg) |
 
-## 전처리 조건 및 비교 목적
-
-흑연 입자 표면에 바인더가 남아 있거나 열처리로 표면이 달라지면 입자가 기포에 붙는 정도도 바뀔 수 있습니다. 리튬을 먼저 침출하는 공정이 이후의 탄소 회수에 미칠 영향을 살펴보고자 조건을 나눴습니다.
-
-| 시료 | 비교 목적 |
+| Feed | Purpose |
 |---|---|
-| 무처리 블랙파우더 | 전처리 전의 부유물·침강물 분리 상태 확인 |
-| 열처리 시료 | 가열에 따른 분리 특성 변화 검토 |
-| 황화배소 시료 | 리튬 선침출을 위한 전처리 이후의 회수 특성 검토 |
+| Untreated black mass | Establish a separation baseline |
+| Heat-treated material | Examine the effect of heating |
+| Material after sulfur-based roasting | Examine recovery after pretreatment for lithium leaching |
 
-## 회수 산물의 원소 농도와 결정상 검토
+## Product analysis
 
-비슷한 모양의 시료가 섞이지 않도록 회수 조건과 시료명을 대조했습니다. 시료 채취량과 처리 조건을 맞추고, ICP 측정값에 희석배수를 적용해 원소별 농도를 비교했습니다. XRD 분석을 위해 선행 연구에서 예상 결정상과 주요 회절 피크도 정리했습니다.
+We collected, filtered and dried the floating and sinking fractions separately. I matched sample IDs to treatment conditions, standardized sample quantities and applied dilution factors to ICP readings. I also reviewed reference phases and diffraction peaks for XRD analysis.
 
-| ICP 분석용 시료 전처리 | 분석 장비와 시료 확인 |
+| ICP sample preparation | Instrument and sample checks |
 |:---|:---|
-| ![ICP 분석용 시료 전처리](../assets/prep.jpg) | ![분석 장비와 시료 확인](../assets/icp.jpg) |
+| ![ICP sample preparation](../assets/prep.jpg) | ![Instrument and sample checks](../assets/icp.jpg) |
 
-## 탄소 순도와 회수율의 해석
+## Carbon purity and recovery
 
-**팀 공정 결과**　회수한 산물의 탄소 순도는 **97.4%**, 원료의 탄소 중 회수한 비율은 **83.9%**였습니다. 두 지표는 각각 산물의 조성과 회수한 탄소의 양을 보여줍니다.
+The recovered product contained **97.4% carbon** and accounted for **83.9% of the carbon in the feed**. Reporting both measures distinguishes product composition from the amount of carbon lost during separation.
 
-순도가 높아도 탄소가 침강물에 많이 남으면 원료를 충분히 활용하지 못합니다. 반대로 회수량이 커도 금속 성분이 함께 섞이면 산물의 순도는 낮아질 수 있습니다. 그래서 두 값을 함께 보고 분리 성능을 평가했습니다.
+## Experimental design
 
-## 실험 설계 포스터
+The poster outlines our pretreatment comparison. The figures above come from a separate team process evaluation.
 
-아래 포스터는 전처리 조건을 비교하기 위한 설계안입니다. 위 수치는 별도 공정 평가 결과입니다.
+![Black mass flotation study](../assets/flotation.png)
 
-![블랙파우더 전처리와 부유선별 설계안](../assets/flotation.png)
-
-*자료 · 2026년 학부연구생 활동 보고서 1–4차 및 졸업 프로젝트 기록*
+*Source: 2026 undergraduate research reports 1–4 and capstone records.*
 
 ---
 
-[프로젝트 목록](../PROJECTS.md)　 ·　[다음 활동 — InduCTRL 자동 교반기 →](./inductrl.md)
+[Projects](../PROJECTS.md)　·　[Next — InduCTRL · Advantech AIoT InnoWorks](../projects/inductrl.md)

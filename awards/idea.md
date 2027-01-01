@@ -1,39 +1,37 @@
-[학부](../README.md)　/　[수상](../AWARDS.md)
+[Profile](../README.md)　/　[Awards](../AWARDS.md)
 
-# 공학교육혁신센터 아이디어 경진대회
+# Campus waste collection routes based on bin fill levels
 
-> **은상**　 ·　2026.07.02
+> **Cl In Duck · Silver Award** · 2 Jul 2026
 
-**담당**　ESP32와 초음파 센서 연결, 이상치 처리 및 경로 모의실험 검토
+**Engineering Education Innovation Center Idea Competition** · Cl In Duck
 
-## Cl In Duck · 적재율 기반 수거 지점 선정
+I connected an ultrasonic sensor to an ESP32 and reviewed the filtering logic and route simulation. The team investigated whether fill-level data could reduce visits to empty bins.
 
-고정 순회 방식에서는 적재량이 적은 지점도 방문하므로 불필요한 이동이 발생합니다. 팀은 초음파 센서로 측정한 적재율과 차오르는 속도를 활용해, 수거가 끝나기 전에 가득 찰 지점까지 예측하는 방식을 제안했습니다.
+## From distance readings to collection routes
 
-## 만재 판정 기준과 방문 순서 산정
+A lid or obstruction can briefly shorten the measured distance. We required **three consecutive readings at or above 85% fill** before marking a bin as full.
 
-센서가 한 번 짧은 거리를 읽었다고 바로 수거 대상으로 지정하면 뚜껑이나 이물질 때문에 불필요한 방문이 생길 수 있습니다. 시제품에서는 적재율이 **3회 연속 85% 이상**일 때 만재로 판정했습니다.
+Our proposed routing model also estimated when each bin would fill based on its current level and rate of change. It selected bins likely to fill during the collection round before calculating the visit order.
 
-발표안에서는 현재 적재율에 시간에 따른 증가 속도를 더해 포화까지 남은 시간을 추정했습니다. 수거하는 동안 가득 찰 가능성이 높은 지점을 먼저 골라낸 뒤, 선택한 지점의 방문 순서를 계산하는 구조입니다.
+![Fill-level prediction and sensor filtering](../assets/logic.png)
 
-![적재량 증가 모델과 센서 신호 필터링 개념도](../assets/logic.png)
+## Simulation results
 
-## 고정 순회 대비 선별 수거의 모의실험 결과
-
-| 비교 항목 | 고정 순회 | 선별 수거 |
+| Metric | Fixed route | Selective collection |
 |---|---:|---:|
-| 방문 지점 | 100개 | 평균 24개 |
-| 이동 거리 | 8.42 km | 4.11 km |
-| 예상 작업 시간 | 4시간 | 2시간 |
+| Stops | 100 | 24 on average |
+| Distance | 8.42 km | 4.11 km |
+| Estimated time | 4 hours | 2 hours |
 
-팀의 모의실험에서 방문 지점은 **76%**, 이동 거리는 **51.2%** 줄었습니다. 100개 지점의 모의 데이터를 사용한 값으로 실제 캠퍼스에서 측정한 절감량은 아닙니다. 아래 화면은 프로그램의 개별 실행 예시입니다.
+The simulation reduced stops by 76% and distance by 51.2% across 100 simulated locations. Field performance remains unverified.
 
-![동적 라우팅 시스템 대시보드](../assets/dashboard.png)
+![Routing dashboard](../assets/dashboard.png)
 
-![지도에 표시한 수거 경로](../assets/route.png)
+![Example route](../assets/route.png)
 
-*자료 · 2026 아이디어 경진대회 클 인 덕 발표 자료*
+*Source: 2026 Cl In Duck competition presentation.*
 
 ---
 
-[수상 목록](../AWARDS.md)　 ·　[다음 수상 — 홍콩 글로벌 프로젝트 →](./hong-kong.md)
+[Awards](../AWARDS.md)　·　[Next — Hong Kong Global Project · 1st Place](../awards/hong-kong.md)

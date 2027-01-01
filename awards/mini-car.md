@@ -1,61 +1,55 @@
-[학부](../README.md)　/　[수상](../AWARDS.md)
+[Profile](../README.md)　/　[Awards](../AWARDS.md)
 
-# 미니카 코인셀 경진대회
+# Folding and winding double-sided electrodes in coin cells
 
-> **2위**　 ·　2025.11.07
+> **Mini Car Battery Challenge · 2nd Place** · 7 Nov 2025
 
-[폴딩 방식 팀 발표 포스터 크게 보기 ↗](../assets/mini.png)
+**My role** · Cathode selection, electrode design, cell assembly and cycling tests using SINOPRO equipment.
 
-**담당**　양극재 선정 · 전극 설계와 조립 · SINOPRO 충방전 시험
+[View the team poster](../assets/mini.png)
 
-## 2016 규격 코인셀의 양극재 선정
+## Cathode selection for a 2016-size coin cell
 
-2016 규격 코인셀에 더 많은 활물질을 넣기 위해 길게 코팅한 전극을 접어 넣었습니다. 폴딩 시제품의 양극재 비교에서 NCM811은 **4.55 mAh**, NCA는 **4.12 mAh**를 기록했습니다. 팀은 모듈 제작에 NCM811을 선택했습니다.
+We folded long coated strips to fit more active material inside the case. In our folded prototypes, NCM811 delivered 4.55 mAh and NCA delivered 4.12 mAh. We selected NCM811 for the module.
 
-## 건조·압연 단계별 전극 두께 비교
+## Tracking thickness through drying and calendering
 
-초기 코팅에서 위치마다 두께가 달라져 슬러리 양을 늘리고 도포 길이를 조정했습니다. 10월 14일에는 같은 전극을 1차 건조 후, 압연 후, 2차 건조 후에 각각 측정했습니다.
+Thickness varied along the coating, so we increased the slurry volume and adjusted the coating length. On October 14, we measured each specimen at three stages. All dimensions are in µm.
 
-| 양극재 | 블레이드 간격 | 1차 건조 후 | 압연 후 | 2차 건조 후 |
+| Cathode | Blade gap | First drying | Calendering | Final drying |
 |---|---:|---:|---:|---:|
-| NCA | 150 µm | 31–34 µm | 29.5 µm | 30.25 µm |
-| NCA | 105 µm | 40–45 µm | 37.3 µm | 30 µm |
-| NCM811 | 150 µm | 30 µm | 27.3 µm | 23–25 µm |
+| NCA | 150 | 31–34 | 29.5 | 30.25 |
+| NCA | 105 | 40–45 | 37.3 | 30 |
+| NCM811 | 150 | 30 | 27.3 | 23–25 |
 
-NCA는 블레이드 간격이 더 좁은 시편에서 1차 건조 후 두께가 더 컸습니다. 두 시편은 용매량도 달랐고, 2차 건조 후에는 모두 약 30 µm였습니다. 이후에는 두께와 함께 같은 길이로 자른 전극의 질량도 비교했습니다.
+The narrower gap produced a thicker NCA coating after the first drying step. Solvent amounts also differed, and both specimens measured about 30 µm after final drying. We therefore compared the mass of equal-length strips alongside thickness.
 
-| NCA 슬러리를 도포한 집전체 | 제작 일지에 남긴 코팅 시편 |
-|:---:|:---:|
-| ![NCA 전극 도포 직후](../assets/mini-nca.jpg) | <img src="../assets/mini-trials.jpg" alt="양극 시편의 표면과 가장자리" width="210"> |
+| Fresh NCA coating | Coating trials |
+|:---|:---|
+| ![Fresh NCA coating](../assets/mini-nca.jpg) | ![Coating trials](../assets/mini-trials.jpg) |
 
-## 접힘부 정렬 편차와 와인딩 적용
+## Switching from folding to winding
 
-전극 3장과 분리막 2장을 함께 접으면 접힘부에서 층이 밀릴 가능성이 있었습니다. 양면에 코팅한 영역이 상대 전극과 마주 보도록 유지하는 것도 중요했습니다. 저는 조립 방식을 폴딩에서 와인딩으로 바꾸고 제작한 셀의 방전 용량을 비교했습니다.
+Repeated short circuits led me to examine alignment at the folds. Three electrodes and two separators could shift relative to each other at each bend. I switched to winding to keep both coated faces aligned with the opposing electrodes.
 
-| 충방전 설정 | 조건 |
-|---|---|
-| 전압 범위 | 2.5–4.2 V |
-| 시험 순서 | 0.1C 1회 → 0.5C 10회 |
-| 와인딩 셀 방전 용량 | **20–25 mAh** |
+I programmed one cycle at 0.1C followed by ten at 0.5C over 2.5–4.2 V. The wound cells delivered **20–25 mAh** in a separate test.
 
-## 시제품 4개의 채널별 방전 용량
+## Four prototype tests
 
-11월 5일에 시작한 시험에서 채널별 첫 방전 용량은 **10.28–13.10 mAh**였습니다. 각 사진 오른쪽 표의 방전 용량(DChg. Cap.)을 읽었습니다. 왼쪽 곡선의 가로축은 질량당 용량(mAh/g)입니다.
+The November 5 records show first-discharge capacities of 10.28–13.10 mAh. I read the discharge column in mAh. The plot axes show specific capacity in mAh/g. The records do not identify the assembly method, so I excluded these cells from the folding and winding comparison.
 
-| 3-2 채널 · 11.58 mAh | 3-3 채널 · 12.25 mAh |
-|:---:|:---:|
-| ![3-2 충방전 곡선](../assets/mini-bts-3216.jpg) | ![3-3 충방전 곡선](../assets/mini-bts-3215.jpg) |
-| **3-4 채널 · 13.10 mAh** | **7-4 채널 · 10.28 mAh** |
-| ![3-4 충방전 곡선](../assets/mini-bts-3214.jpg) | ![7-4 충방전 곡선](../assets/mini-bts-3213.jpg) |
+| 3-2 · 11.58 mAh | 3-3 · 12.25 mAh |
+|:---|:---|
+| ![3-2 · 11.58 mAh](../assets/mini-bts-3216.jpg) | ![3-3 · 12.25 mAh](../assets/mini-bts-3215.jpg) |
+| **3-4 · 13.10 mAh** | **7-4 · 10.28 mAh** |
+| ![Channel 3-4](../assets/mini-bts-3214.jpg) | ![Channel 7-4](../assets/mini-bts-3213.jpg) |
 
-사진 속 시제품은 조립 방식이 기록돼 있지 않아 폴딩과 와인딩 성능 비교에서 제외했습니다.
+## Folded-cell module
 
-## 폴딩 셀의 실측 용량과 모듈 예상 용량
+Our poster reports an average measured capacity of **10.5 mAh per folded cell** and a projected **42 mAh** for four cells in parallel. Fabrication conditions varied between trials, so the capacity difference cannot be attributed to winding alone.
 
-포스터에는 폴딩 방식의 셀당 평균 실측값 **10.5 mAh**와 4병렬 모듈의 예상값 **42 mAh**가 함께 나옵니다. 와인딩 셀의 20–25 mAh는 별도 시험에서 측정한 값입니다. 제작 조건이 달라 용량 차이를 조립 방식만의 효과로 해석하기는 어렵습니다.
-
-![미니카 코인셀 팀 발표 포스터 본문](../assets/mini.png)
+![Team poster on folded coin cells](../assets/mini.png)
 
 ---
 
-[수상 목록](../AWARDS.md)　 ·　[다음 수상 — 공학교육혁신센터 아이디어 경진대회 →](./idea.md)
+[Awards](../AWARDS.md)　·　[Next — Cl In Duck · Silver Award](../awards/idea.md)

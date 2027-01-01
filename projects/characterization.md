@@ -1,65 +1,59 @@
-[학부](../README.md)　/　[프로젝트](../PROJECTS.md)　/　소재분석공학
+[Profile](../README.md)　/　[Projects](../PROJECTS.md)
 
-# 흑연 음극과 전해질 분석
+# Graphite anode structure, surface chemistry and electrolyte composition
 
-> 분석 보고서 **6편** 작성
+> **Materials Characterization**
 
-**교과 프로젝트**　·　시료 준비, 장비 실습, 측정 결과 해석
+**Materials characterization coursework** · I prepared samples, operated instruments and interpreted the measurements in six reports.
 
-충방전 이력에 따라 흑연 음극의 구조와 표면이 어떻게 달라지는지 살펴봤습니다. 조립 전 음극과 1회 및 300회 사이클을 거친 음극을 구분하고, 각 분석법으로 확인할 수 있는 특성을 보고서에 정리했습니다.
+I compared graphite before assembly and after one and 300 cycles. Each technique addressed a different aspect of electrode or electrolyte behavior.
 
-| 분석 대상 | 분석법 | 보고서에서 다룬 내용 |
+| Sample | Methods | Question |
 |---|---|---|
-| 흑연 음극 단면 | SEM–EDX | 단면 형상과 위치별 원소 분포 비교 |
-| 음극 결정 구조와 표면 | XRD · XPS | 회절 패턴과 표면 화학 상태 해석 |
-| 전극과 전해질 | TGA · GC–MS · FT–IR | 온도에 따른 질량 변화와 전해질 유기 성분 분석 |
+| Graphite cross sections | SEM–EDX | How do morphology and elemental distribution vary by location? |
+| Electrode structure and surface | XRD and XPS | What do diffraction patterns and surface chemical states reveal? |
+| Electrodes and electrolytes | TGA, GC–MS and FT–IR | How do mass and organic composition vary? |
 
-**국소 두께 편차의 해석**　조립 전 흑연 음극의 한 단면이 예상 범위인 20–25 µm보다 얇아 보였습니다. 다른 위치의 단면과 EDX 원소 지도를 대조했지만 원인은 확인되지 않았습니다. 보고서에는 해당 위치에서 관찰한 결과와 전극 전체에 대해 판단할 수 있는 범위를 구분했습니다.
+## SEM–EDX cross sections
 
-## SEM–EDX · 흑연 음극 단면과 원소 분포
+I cut the samples in a glovebox and secured them to a holder. Both micrographs show uncycled electrodes at 2,000× magnification.
 
-글러브박스에서 시료를 잘라 홀더에 고정했습니다. 아래 두 단면은 모두 조립 전 음극이며 공칭 배율은 2,000배입니다.
-
-| 시료 절단 | 홀더 고정 |
+| Sectioning | Mounting |
 |:---|:---|
-| ![시료 절단](../assets/sem-cut.jpg) | ![홀더 고정](../assets/sem-mount.jpg) |
+| ![Sectioning](../assets/sem-cut.jpg) | ![Mounting](../assets/sem-mount.jpg) |
 
-| 첫 번째 측정 위치 | 두 번째 측정 위치 |
+| First location | Second location |
 |:---|:---|
-| ![첫 번째 측정 위치](../assets/sem-a.jpg) | ![두 번째 측정 위치](../assets/sem-b.jpg) |
+| ![First location](../assets/sem-a.jpg) | ![Second location](../assets/sem-b.jpg) |
 
-### 단면 두께의 재현성 검증 방법
+One section appeared thinner than the expected 20–25 µm. I compared other locations and EDX maps but could not establish the cause. A repeat study would measure multiple positions at the same magnification and flag folded or oblique sections.
 
-단면 사진의 측정 위치를 표시하고 같은 배율에서 여러 지점의 두께를 구해 분포를 비교하겠습니다. EDX 원소 지도는 집전체와 활물질층의 경계를 확인하는 보조 자료로 활용할 수 있습니다. 단면이 비스듬하거나 접혀 보이는 지점은 별도로 표시해야 측정 위치의 영향을 검토할 수 있습니다.
+## FT–IR pellet preparation
 
-## FT–IR · 분말 시료의 펠릿 성형과 측정
+I ground the sample with KBr, pressed it into a pellet and recorded the spectrum.
 
-KBr과 시료를 함께 분쇄하고 몰드에 옮겨 압축했습니다. 펠릿을 장착해 측정한 뒤 스펙트럼을 보고서에 정리했습니다.
-
-| 시료와 KBr 분쇄 | 몰드에 분말 투입 |
+| Grinding with KBr | Filling the die |
 |:---|:---|
-| ![시료와 KBr 분쇄](../assets/powder.jpg) | ![몰드에 분말 투입](../assets/mold.jpg) |
+| ![Grinding with KBr](../assets/powder.jpg) | ![Filling the die](../assets/mold.jpg) |
 
-| 핸드 프레스 | 분석용 펠릿 |
+| Hand press | Finished pellet |
 |:---|:---|
-| ![핸드 프레스](../assets/press.jpg) | ![분석용 펠릿](../assets/pellet.jpg) |
+| ![Hand press](../assets/press.jpg) | ![Finished pellet](../assets/pellet.jpg) |
 
-![FT–IR 스펙트럼 측정 화면](../assets/spectrum.jpg)
+![FT–IR spectrum](../assets/spectrum.jpg)
 
-## XPS와 GC–MS · 시료 장착 및 주입
+## XPS and GC–MS sample handling
 
-고체 전극의 표면을 분석할 때는 시료를 홀더에 고정했습니다. 전해질의 유기 성분을 분석할 때는 액체 시료를 바이알에 담아 주입 순서대로 배열했습니다.
+I mounted solid electrodes for XPS and arranged liquid electrolyte vials in injection order for GC–MS.
 
-| XPS 시료 홀더 | 챔버에 홀더 장착 |
+| XPS holder | Chamber loading |
 |:---|:---|
-| ![XPS 시료 홀더](../assets/holder.jpg) | ![챔버에 홀더 장착](../assets/xps.jpg) |
+| ![XPS holder](../assets/holder.jpg) | ![Chamber loading](../assets/xps.jpg) |
 
-| GC–MS 바이알 준비 | 주입 순서에 따라 배치 |
+| GC–MS vials | Injection sequence |
 |:---|:---|
-| ![GC–MS 바이알 준비](../assets/vials.jpg) | ![주입 순서에 따라 배치](../assets/injector.jpg) |
-
-*사진 · 이차전지 소재분석공학 실습 보고서*
+| ![GC–MS vials](../assets/vials.jpg) | ![Injection sequence](../assets/injector.jpg) |
 
 ---
 
-[프로젝트 목록](../PROJECTS.md)　 ·　[다음 활동 — 소듐이온전지 하드카본 음극 →](./sodium-ion.md)
+[Projects](../PROJECTS.md)　·　[Next — Sodium-Ion Batteries · Industry Project](../projects/sodium-ion.md)

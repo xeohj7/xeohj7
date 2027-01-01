@@ -1,27 +1,27 @@
-[학부](../README.md)　/　[프로젝트](../PROJECTS.md)　/　FEET Lab
+[Profile](../README.md)　/　[Projects](../PROJECTS.md)
 
-# MoS₂ 박막 성장
+# Substrate temperature, film growth and Raman response in CVD-grown MoS₂
 
-> 기판 온도에 따른 박막 형성과 라만 신호 비교
+> **MoS₂ Thin Films · FEET Lab** · Mar–Jul 2024
 
-**FEET Lab 학부연구**　2024.03–07 · CVD 공정 조건 조절, 라만 분석, 박막 소자 제작 참여
+**Undergraduate researcher** · Chemical vapor deposition (CVD), Raman spectroscopy and thin-film device fabrication.
 
-## Pd 황화에 따른 상 변화와 라만 신호의 한계
+## Investigating weak Raman signals
 
-Pd 황화에 따른 단층 MoS₂의 상 변화와 수소 발생 반응을 다루는 연구에 참여했습니다. 일부 시료의 라만 신호가 약해 스펙트럼으로 상 변화를 판별하기 어려웠습니다. 우선 분석 대상인 박막이 어떻게 형성됐는지 확인했습니다.
+I participated in research on how palladium sulfidation affects the phase of monolayer MoS₂ for the hydrogen evolution reaction. Weak Raman signals made it difficult to identify phase changes in several samples. I first examined whether growth conditions affected film formation.
 
-## 기판 온도에 따른 박막 형성과 라만 스펙트럼 비교
+## Substrate temperature and film growth
 
-다른 합성 조건을 유지하면서 화학기상증착(CVD) 공정의 기판 온도를 바꿨습니다. 각 조건에서 성장한 박막의 형성 상태를 확인한 뒤 시료별 라만 스펙트럼을 대조했습니다.
+I varied the CVD substrate temperature while holding other synthesis settings constant, then compared film formation and Raman spectra across samples.
 
-| 질문 | 관찰과 판단 |
+| Observation | Interpretation |
 |---|---|
-| 기판 온도를 바꾸면 박막 형성이 달라지는가? | 온도를 조정한 뒤 박막 형성이 개선됐습니다. |
-| 라만 신호도 강해졌는가? | 확보한 스펙트럼에서는 신호 세기 개선을 확정하기 어려웠습니다. |
-| 상 변화를 판단할 수 있는가? | 신호가 약한 시료의 상 변화에 대해서는 결론을 보류했습니다. |
+| Film formation improved after adjusting the substrate temperature. | The observations informed our choice of growth conditions. |
+| Raman spectra remained weak in some samples. | The data did not establish a consistent increase in signal intensity. |
+| Phase assignment remained ambiguous. | I withheld a phase assignment for samples with insufficient signal. |
 
-박막이 잘 형성됐다는 관찰은 다음 합성 조건을 정하는 근거가 됐습니다. 결정상에 대한 결론은 라만 데이터로 뒷받침할 수 있는 범위로 제한했습니다.
+The growth observations supported further process adjustments. Establishing a phase change would require clearer spectroscopic evidence.
 
 ---
 
-[프로젝트 목록](../PROJECTS.md)　 ·　[다음 활동 — 폐배터리 음극재 부유선별 →](./flotation.md)
+[Projects](../PROJECTS.md)　·　[Next — Battery Recycling · Capstone](../projects/flotation.md)

@@ -1,50 +1,39 @@
-[학부](../README.md)　/　[프로젝트](../PROJECTS.md)　/　연합경진대회
+[Profile](../README.md)　/　[Projects](../PROJECTS.md)
 
-# NCM 양극재의 조성과 충전 상태에 따른 열안정성
+# Effects of nickel content and state of charge on heat release
 
-> **완충한 NCM 811에서 주요 발열 구간이 가장 먼저 시작됐습니다.**  
-> 팀이 DSC 곡선에서 읽은 주요 발열 개시 온도는 NCM 811이 약 190 °C, NCM 622가 약 240 °C, NCM 523이 약 250 °C였습니다.
+> **NCM Cathodes · SBRC**
 
-**제3회 이차전지 혁신융합대학 연합경진대회 참가 · SBRC 팀원**  
-발표 주제 「리튬이온배터리 NCM 전극 열안정성 분석」
+**Third COSS Battery Competition** · I participated in the SBRC team study of NCM cathode thermal stability using differential scanning calorimetry (DSC).
 
-## 조성 및 충전 상태에 따른 비교 설계
+## Comparing cathodes at matched states of charge
 
-NCM 양극재는 니켈·코발트·망간의 비율에 따라 조성이 달라집니다. 같은 양극재도 충전할수록 양극에서 리튬이 빠져나가므로, 소재별 발열 특성을 비교하려면 충전 상태를 함께 고려해야 합니다.
+Charging removes lithium from the cathode, which can affect heat release. We first compared charge states within each composition, then compared fully charged specimens across compositions.
 
-팀은 먼저 같은 소재에서 충전 상태에 따른 열흐름 변화를 살피고, 이어서 완충 조건을 기준으로 세 조성의 발열 구간을 비교했습니다.
+We targeted 0%, 50% and 100% state of charge (SOC). We heated approximately 2 mg of each sample from 20 to 450 °C at 10 °C/min.
 
-| 실험 항목 | 조건 |
-|---|---|
-| 양극재 | NCM 523, 622, 811 |
-| 목표 충전 상태(SOC) | 0%, 50%, 100% |
-| 측정 방법 | 시차주사열량법(DSC) · 시료 약 2 mg |
-| 온도 조건 | 20 °C에서 450 °C까지 분당 10 °C 승온 |
+## Fully charged electrodes
 
-## 완충 양극재의 발열 개시 온도 비교
+[![DSC traces for three fully charged cathodes](../assets/ncm.png)](../assets/ncm.png)
 
-[![완충 상태에서 NCM 523, 622, 811의 온도별 열흐름을 비교한 DSC 그래프](../assets/ncm.png)](../assets/ncm.png)
+*Figure 4. Black, red and blue denote NCM 523, 622 and 811, respectively. The final zero in the sample label indicates the fully charged condition.*
 
-*발표 자료 그림 4 · 검정은 NCM 523, 빨강은 622, 파랑은 811입니다. 시료명의 마지막 숫자 0은 양극에 남은 리튬의 상대량을 나타내며, 완충 상태에 해당합니다.*
-
-| 양극재 | Ni ∶ Co ∶ Mn | 초기 열흐름 변화 | 주요 발열 개시 온도 |
+| Cathode | Ni ∶ Co ∶ Mn | Early heat-flow change | Main exotherm onset |
 |---|---|---|---|
-| NCM 523 | 5 ∶ 2 ∶ 3 | 약 160 °C | 약 250 °C |
-| NCM 622 | 6 ∶ 2 ∶ 2 | 약 160 °C | 약 240 °C |
-| NCM 811 | 8 ∶ 1 ∶ 1 | 별도 구분 어려움 | **약 190 °C** |
+| NCM 523 | 5 ∶ 2 ∶ 3 | ~160 °C | ~250 °C |
+| NCM 622 | 6 ∶ 2 ∶ 2 | ~160 °C | ~240 °C |
+| NCM 811 | 8 ∶ 1 ∶ 1 | No distinct early peak | ~190 °C |
 
-NCM 523과 622에서는 약 160 °C에서 작은 변화가 먼저 보였습니다. 이후 큰 발열 피크로 이어지는 구간을 비교하면 NCM 811이 NCM 523보다 약 **60 °C** 낮은 온도에서 시작했습니다. 이 온도는 회수한 전극 시료에서 관찰한 값으로, 완성된 배터리 셀의 열폭주 온도와는 구분됩니다.
+The main exotherm in NCM 811 began about 50 °C below NCM 622 and 60 °C below NCM 523. These measurements apply to recovered electrodes. Cell-level thermal runaway requires separate testing.
 
-## 정전류 충전 시간에 따른 SOC 추정 오차
+## Uncertainty in the intermediate SOC
 
-NCM 622와 811에서는 양극에 남은 리튬이 적을수록 발열 개시점과 피크가 낮은 온도 쪽으로 이동하는 경향을 보였습니다. 다만 중간 충전 상태를 만드는 과정에서 비교 기준에 오차가 있었습니다.
+NCM 622 and 811 tended to release heat at lower temperatures as lithium content decreased. We initially set current from a nominal capacity of 190 mAh/g and used half the constant-current charging time to target 50% SOC. Recalculation using measured capacities suggested an actual range of **40–70%**.
 
-초기 설계에서는 상용 전극의 비용량 190 mAh/g을 기준으로 전류를 정했습니다. 목표 SOC 50%는 정전류 충전 시간의 절반으로 설정했는데, 팀이 실제 용량을 기준으로 다시 검토한 결과 **약 40–70%**에 걸칠 수 있었습니다.
+We proposed measuring stabilized capacity after initial cycling and using cumulative charge to set SOC for each electrode.
 
-후속 실험에서는 전극별로 초기 사이클을 거쳐 안정된 비용량을 먼저 측정하고, 각 전극의 누적 충전량을 기준으로 SOC를 맞추는 방법을 제안했습니다.
-
-*자료 · SBRC 연합경진대회 연구 결과 발표, 4–10쪽*
+*Source: SBRC competition presentation, pp. 4–10.*
 
 ---
 
-[SBRC 동아리 우수상 및 운영 활동](../awards/sbrc.md)　 ·　[다음 활동 — 리튬 금속 레이저 패터닝 →](./et-lab.md)
+[Projects](../PROJECTS.md)　·　[Next — Lithium Metal · ET Lab](../projects/et-lab.md)

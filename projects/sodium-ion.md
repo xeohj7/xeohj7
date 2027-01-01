@@ -1,30 +1,26 @@
-[학부](../README.md)　/　[프로젝트](../PROJECTS.md)　/　산학 프로젝트
+[Profile](../README.md)　/　[Projects](../PROJECTS.md)
 
-# 소듐이온전지 하드카본 음극의 계면 저항과 열거동
+# How electrolyte salt composition affects interfacial resistance and thermal behavior in hard carbon
 
-> **계면 저항이 가장 낮은 전해질은 열을 가했을 때도 곡선 변화가 가장 늦게 나타날까?**  
-> NaFSI 단독 조성에서 저항이 가장 낮았습니다. 반면 DSC 곡선의 최저점 온도는 NaPF₆와 NaFSI를 7대 3으로 섞었을 때 가장 높았습니다.
+> **Sodium-Ion Batteries · Industry Project** · Jun–Jul 2026
 
-**2026.06–07 · 산학 프로젝트 팀장**  
-실험을 설계하고 하드카본 하프셀을 제작했습니다. 충방전 조건을 설정하고 전기화학 임피던스 분광법(EIS)과 시차주사열량법(DSC)으로 조성별 차이를 분석했습니다.
+**Team lead** · I designed the experiment, built hard-carbon half-cells, programmed cycling conditions and analyzed impedance and calorimetry data.
 
-## 전해질 조성에 따른 계면 특성 평가
+## Comparing electrolyte formulations
 
-저는 팀장으로서 전해질 조성에 따른 계면 저항과 열적 특성의 관계를 평가하기 위해 실험을 설계했습니다. 하드카본 하프셀을 제작하고 충방전 조건을 설정한 뒤 전기화학 임피던스 분광법(EIS)과 시차주사열량법(DSC)으로 조성별 차이를 분석했습니다.
+The interphase formed during initial cycling may influence both sodium-ion transfer and thermal reactions. To examine whether the two responses followed the same trend, I varied the NaPF₆ to NaFSI ratio while keeping the solvent and total amount of salt constant.
 
-초기 충방전 과정에서 전해질이 분해되면서 하드카본 표면에 피막(SEI)이 형성됩니다. 이 피막은 소듐 이온이 전극에 드나들 때의 저항과 가열 시 계면에서 일어나는 반응에 모두 영향을 줄 수 있습니다. 두 특성이 같은 방향으로 달라지는지 알아보기 위해 용매와 염의 총량을 고정했습니다.
-
-| 단계 | 실험 조건 |
+| Step | Conditions |
 |---|---|
-| 전해질 제조 | EC·PC·DEC를 부피비 3∶3∶4로 혼합하고 FEC 3 wt% 첨가 |
-| 조성 설계 | 혼합 용매 5 mL당 염 총량을 5 mmol로 고정하고 NaPF₆와 NaFSI 몰비를 5단계로 변경 |
-| 하프셀 제작 | 하드카본 작동 전극과 소듐 금속 상대 전극 사용 |
-| 계면 분석 | 초기 충방전 전후의 임피던스를 비교하고 5사이클 후 25 °C에서 측정한 데이터를 등가회로로 분석 |
-| 열분석 | 회수한 전극을 DMC로 세척·건조한 뒤 DSC로 열흐름 측정 |
+| Electrolyte | EC, PC and DEC at 3∶3∶4 by volume with 3 wt% FEC |
+| Salt loading | 5 mmol per 5 mL of mixed solvent |
+| Half-cell | Hard-carbon working electrode and sodium metal counter electrode |
+| EIS | Compare impedance before and after cycling and fit an equivalent circuit after five cycles at 25 °C |
+| DSC | Wash recovered electrodes with DMC and dry before thermal analysis |
 
-## 전해질 5종의 측정 결과
+## Results
 
-| 시료 | NaPF₆ ∶ NaFSI | 피막 저항 Rf (Ω) | 전하 전달 저항 Rct (Ω) | DSC 곡선 최저점 온도 |
+| Sample | NaPF₆ ∶ NaFSI | Film resistance (Ω) | Charge-transfer resistance (Ω) | DSC minimum (°C) |
 |---|---:|---:|---:|---:|
 | G1 | 10 ∶ 0 | 306.3 | 144.2 | 269 °C |
 | G2 | 7 ∶ 3 | 320.5 | 152.5 | **289 °C** |
@@ -32,30 +28,26 @@
 | G4 | 3 ∶ 7 | 229.2 | 119.5 | 255 °C |
 | G5 | 0 ∶ 10 | **204.5** | **35.9** | 258 °C |
 
-### EIS에서 확인한 조성별 차이
+### Electrochemical impedance spectroscopy
 
-![5사이클 후 25 °C에서 측정한 전해질 5종의 나이퀴스트 선도와 등가회로](../assets/sodium-eis.png)
+![Nyquist plots and equivalent circuit](../assets/sodium-eis.png)
 
-NaPF₆만 사용한 G1과 비교하면 NaFSI만 사용한 G5의 피막 저항은 약 **33%**, 전하 전달 저항은 약 **75%** 낮았습니다. 다만 NaFSI를 30% 넣은 G2에서는 두 저항이 오히려 G1보다 높았습니다. 
+Compared with NaPF₆ alone, NaFSI alone showed approximately **33% lower film resistance and 75% lower charge-transfer resistance**. The fitted arcs overlapped, so assigning these changes to a particular interphase component would require surface analysis.
 
-그래프에서 피막과 전하 전달에 해당하는 반원이 뚜렷하게 분리되지 않았습니다. 따라서 표의 저항값은 등가회로로 추정한 값이며, 특정 피막 성분이 저항을 낮췄는지는 추가 표면 분석이 필요합니다.
+### Differential scanning calorimetry
 
-### DSC 곡선의 최저점과 발열 개시 온도의 구분
+<img src="../assets/sodium-dsc.png" width="530" alt="Vertically offset DSC curves and marked minima">
 
-<img src="../assets/sodium-dsc.png" width="530" alt="기준선을 보정하고 세로로 간격을 둔 G1–G5 DSC 곡선과 각 최저점">
+No distinct exothermic peak appeared at 100–150 °C. I examined the curves up to 400 °C and found broad minima at 255–289 °C. Heat flow rose in the exothermic direction above 300 °C, but the scan did not resolve the full reaction.
 
-*곡선을 구분하기 위해 세로 위치를 옮겼습니다. 별표는 각 곡선의 최저점입니다.*
+The 7∶3 mixture had the highest curve minimum at **289 °C**. This temperature cannot establish exothermic onset or rank cell safety. Interphase decomposition, residual electrolyte and material removed during washing could all affect the curves.
 
-100–150 °C에서 뚜렷한 발열 피크가 보이지 않아 400 °C까지의 곡선 전체를 검토했습니다. 모든 시료에서 255–289 °C 사이에 완만한 최저점이 나타났고, 300 °C 이상에서 열흐름이 발열 방향으로 증가했습니다. 측정이 끝날 때까지 반응의 최대점과 종료점을 확인하기 어려웠습니다.
+## Follow-up experiment
 
-**G2의 289 °C는 곡선의 최저점 온도입니다.** 이 값만으로 발열 개시 온도나 셀의 안전성 순위를 정할 수 없습니다. 피막 분해와 잔류 전해질 반응이 겹쳤을 가능성, 세척 중 반응물 일부가 제거됐을 가능성을 함께 검토했습니다.
+The initial study included 0%, 50% and 100% state of charge. I would repeat G2 and G5 at matched states of charge while controlling sample mass, washing, drying and heating rate.
 
-## 충전 상태 및 시료 전처리 조건의 통제
-
-충전 상태(SOC) 0%, 50%, 100%로 나눴던 초기 실험을 바탕으로, 같은 SOC에서 G2와 G5를 우선 비교하고자 합니다. 시료 질량과 세척·건조 조건, 승온 속도를 통일해 반복 측정하면 두 조성의 곡선 차이가 재현되는지 확인할 수 있습니다.
-
-*자료 · 2026 하계 산학 프로젝트 팀 최종 발표, 8–9쪽 및 13–19쪽*
+*Source: Summer 2026 industry project presentation, pp. 8–9 and 13–19.*
 
 ---
 
-[프로젝트 목록](../PROJECTS.md)　 ·　[다음 활동 — 할라이드 고체전해질 DFT →](./dft.md)
+[Projects](../PROJECTS.md)　·　[Next — Halide Solid Electrolytes · DFT](../projects/dft.md)

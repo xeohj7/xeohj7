@@ -1,48 +1,37 @@
-[학부](../README.md)　/　[프로젝트](../PROJECTS.md)　/　알파프로젝트
+[Profile](../README.md)　/　[Projects](../PROJECTS.md)
 
-# 전기차 회생제동과 배터리 용량 변화
+# Battery capacity loss under repeated charging pulses
 
-> **짧은 충전이 자주 반복되면 배터리 용량은 어떻게 달라질까?**  
-> 1차와 3차 진단 사이에 방전 용량이 가장 많이 줄어든 조건은 1C로 5초씩 45회 충전한 그룹이었습니다.
+> **Regenerative Braking · EVolve** · Sep–Dec 2025
 
-**2025.09–12 · EVolve 팀**　배터리 스트레스 요인 분석 및 기술 조사
+**Alpha Project · EVolve** · I reviewed regenerative braking technologies and analyzed potential battery stress factors.
 
-[연구 포스터 바로 보기](#poster)
+[View the research poster](#poster)
 
-## 회생제동 전류를 모사한 충전 펄스 설계
+## Simulating regenerative braking
 
-전기차가 감속하면 모터가 발전기 역할을 하면서 배터리에 짧은 충전 전류가 흐릅니다. EVolve 팀은 회생제동 때 흐르는 전류의 크기와 충전이 반복되는 빈도 중 어느 쪽이 용량 변화와 더 밀접한지 검토했습니다.
+We investigated how the magnitude and frequency of charging pulses during discharge relate to capacity loss. We brought Samsung SDI INR21700-50E cells from 100% to 50% state of charge, then applied pulses during discharge from 50% to 20%. Each cycle ended with a recharge to 50%. The baseline rate was 0.5C. We ran 30 cycles and measured discharge capacity every ten cycles.
 
-삼성SDI INR21700-50E 셀을 충전 상태(SOC) 100%에서 50%로 맞춘 뒤, **50%에서 20%까지 방전하는 구간**에 회생제동을 모사한 충전 펄스를 넣었습니다. 이후 50%까지 다시 충전했습니다. 펄스를 제외한 충방전은 0.5C로 통일하고, 이 과정을 30회 반복하며 10회마다 방전 용량을 측정했습니다.
+## Capacity by pulse condition
 
-## 펄스 조건별 방전 용량 변화
-
-| 펄스 설정 | 횟수 · 간격 | 10회차 (Ah) | 20회차 (Ah) | 30회차 (Ah) | 10→30회차 감소량 |
+| Pulse | Count and spacing | Cycle 10 (Ah) | Cycle 20 (Ah) | Cycle 30 (Ah) | Loss, cycles 10–30 |
 |---|---|---:|---:|---:|---:|
-| 펄스 없음 | 대조군 | 4.8900 | 4.8887 | 4.8789 | 11.1 mAh |
-| 1C · 5초 | 45회 · 58초 | 4.8870 | 4.8788 | 4.8729 | **14.1 mAh** |
-| 2C · 10초 | 45회 · 58초 | 4.8846 | 4.8811 | 4.8726 | 12.0 mAh |
-| 2C · 10초 | 30회 · 82초 | 4.8805 | 4.8709 | 4.8741 | 6.4 mAh |
+| None | Control | 4.8900 | 4.8887 | 4.8789 | 11.1 mAh |
+| 1C for 5 s | 45 at 58 s | 4.8870 | 4.8788 | 4.8729 | **14.1 mAh** |
+| 2C for 10 s | 45 at 58 s | 4.8846 | 4.8811 | 4.8726 | 12.0 mAh |
+| 2C for 10 s | 30 at 82 s | 4.8805 | 4.8709 | 4.8741 | 6.4 mAh |
 
-*감소량은 첫 진단과 마지막 진단의 차이입니다. 표의 C-rate는 시험 설정값이며 실제 인가 전류는 별도 확인이 필요합니다.*
+At 2C for 10 seconds, the 45-pulse group lost **5.6 mAh more** than the 30-pulse group. At 45 pulses, the 1C group lost 2.1 mAh more than the 2C group. Our team proposed tracking braking frequency alongside peak charging current in the battery management system.
 
-## 펄스 횟수 및 전류 조건별 비교
+## Limits of the comparison
 
-2C·10초로 설정한 두 그룹을 비교하면 45회 그룹의 용량 감소량은 30회 그룹보다 **5.6 mAh** 컸습니다. 반대로 횟수를 45회로 맞춘 두 그룹에서는 1C·5초 조건의 감소량이 2C·10초 조건보다 2.1 mAh 컸습니다.
-
-이 결과를 바탕으로 팀은 배터리 관리 시스템(BMS)이 최대 충전 전류와 함께 **일정 시간 안에 회생제동이 반복된 횟수**도 기록하고, 잦은 감속 구간에서 회생제동 강도를 조절하는 방안을 제안했습니다.
-
-## 누적 충전량의 영향과 해석 범위
-
-펄스 횟수가 달라지면 누적 충전량도 달라집니다. 또 2C·30회 그룹은 마지막 진단에서 용량이 소폭 회복됐습니다. 빈도의 영향만 확인하려면 누적 충전량을 맞추고 실제 전류를 기록하면서 여러 셀에서 같은 경향이 나타나는지 확인해야 합니다.
+Changing pulse count also changed cumulative charge. The 30-pulse group showed a small recovery at cycle 30. Isolating frequency would require matching total charge, recording actual current and repeating the experiment across multiple cells.
 
 <a name="poster"></a>
-## EVolve 연구 포스터
+## EVolve research poster
 
-[![알파프로젝트 회생제동 실험 설계와 네 그룹의 방전 용량 변화](../assets/alpha.png)](../assets/alpha.png)
-
-*2025년 2학기 알파프로젝트 · 이미지를 누르면 확대해서 볼 수 있습니다.*
+[![Test design and capacity results](../assets/alpha.png)](../assets/alpha.png)
 
 ---
 
-[프로젝트 목록](../PROJECTS.md)　 ·　[다음 활동 — 이차전지 연합경진대회 →](./ncm-dsc.md)
+[Projects](../PROJECTS.md)　·　[Next — NCM Cathodes · SBRC](../projects/ncm-dsc.md)

@@ -1,25 +1,21 @@
-[학부](../README.md)　/　[수상](../AWARDS.md)
+[Profile](../README.md)　/　[Awards](../AWARDS.md)
 
-# COSS 이차전지 동아리 SBRC
+# Materials procurement and experiment planning for SBRC
 
-> **우수상**　 ·　2026.01.22
+> **COSS Battery Club · Excellence Award** · 22 Jan 2026
 
-**역할**　이차전지 동아리 총무 · 실험 설계 및 경진대회 준비
+**My role** · Treasurer, experiment planning and competition preparation.
 
-## 재료 조달 비용과 실험 일정의 조정
+## Balancing cost and lead time
 
-전극 재료를 준비할 때 팀은 완제품을 구매하는 방법과 전구체를 구입해 직접 준비하는 방법을 검토했습니다. 완제품은 준비 시간을 줄일 수 있었지만 비용 부담이 컸습니다. 전구체를 쓰면 재료비를 아낄 수 있는 대신 실험 전에 추가 작업이 필요했습니다.
+Buying finished electrode materials shortened preparation time but increased costs. Preparing materials from precursors required additional lab time. I contacted precursor suppliers to verify stock and delivery dates, then coordinated the experiment schedule with the team to account for preparation time.
 
-저는 총무로서 전구체 판매처를 직접 찾아 구매 가능 여부와 납기를 확인했습니다. 재료가 도착한 뒤 준비에 걸리는 시간까지 반영해 팀원들과 실험 일정을 조율했습니다.
+## Sharing cell test results
 
-## 셀 제작 조건 및 시험 결과 공유
+When early cells underperformed, my initial review left teammates waiting for information they needed to plan the next build. I began sharing fabrication conditions and test results for failed cells as well. We used those records to prioritize likely causes and agree on the next experiment.
 
-초기 셀의 성능이 기대에 못 미쳤을 때 처음에는 혼자 조건을 검토했습니다. 그동안 팀원들은 다음 셀에서 어떤 변수를 바꿀지 결정하기 어려웠습니다. 이후에는 실패한 셀의 제작 조건과 시험 결과도 먼저 공유하고, 가능성이 높은 원인과 후속 실험 순서를 함께 정했습니다.
-
-**관련 연구**　[제3회 이차전지 연합경진대회 · NCM 양극재 열안정성 분석](../projects/ncm-dsc.md)
-
-**관련 제작 기록**　[CO-SHOW 전극 및 배터리 팩 제작](./co-show.md)
+[Related study on NCM cathodes](../projects/ncm-dsc.md) · [CO-SHOW battery pack](./co-show.md)
 
 ---
 
-[수상 목록](../AWARDS.md)　 ·　[다음 수상 — CO-SHOW 로봇용 배터리 팩 →](./co-show.md)
+[Awards](../AWARDS.md)　·　[Next — CO-SHOW · Busan Mayor’s Award](../awards/co-show.md)

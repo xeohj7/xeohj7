@@ -1,27 +1,23 @@
-[학부](../README.md)　/　[프로젝트](../PROJECTS.md)　/　ET Lab
+[Profile](../README.md)　/　[Projects](../PROJECTS.md)
 
-# 리튬 금속 레이저 패터닝
+# Surface morphology of laser-patterned lithium electrodes after cycling
 
-> 충방전 후 표면 형상을 SEM으로 비교
+> **Lithium Metal · ET Lab** · Jan–Aug 2026
 
-**ET Lab 학부연구**　2026.01–08 · 레이저 가공, 셀 조립, 충방전, SEM 관찰
+**Undergraduate researcher** · Laser processing, cell assembly, cycling and scanning electron microscopy (SEM).
 
-## 가공 형상과 충방전 유래 표면 변화의 구분
+## Separating machining effects from cycling effects
 
-레이저로 가공한 리튬 금속의 표면 형상은 충방전 과정에서도 달라질 수 있습니다. 최종 사진을 해석하려면 레이저로 만든 형상과 셀을 구동하며 생긴 변화를 구분해야 했습니다.
+The electrode surface can change during both laser processing and electrochemical cycling. I compared post-cycling surface features with the processing conditions used for each specimen.
 
-## 전극 가공 및 셀 평가 절차
+1. **Laser processing** · I adjusted processing conditions to vary lithium metal thickness and form surface patterns.
+2. **Cell testing** · I assembled cells using the patterned electrodes and ran charge–discharge tests.
+3. **SEM analysis** · I inspected surface morphology and dendritic lithium formation after cycling.
 
-1. **레이저 가공**　실험실의 가공 조건을 조절해 리튬 금속의 두께를 바꾸고 표면에 패턴을 형성했습니다.
-2. **셀 제작과 평가**　가공한 전극으로 셀을 조립하고 충방전을 진행했습니다.
-3. **표면 관찰**　SEM으로 충방전 후의 표면과 수지상 리튬 형성 양상을 살펴보고 가공 조건과 대조했습니다.
+## Limits of post-cycling images
 
-## SEM 관찰의 한계와 대조군 설계
-
-충방전 후 한 번 촬영한 이미지에는 두 공정의 영향이 함께 남습니다. 특정 패턴이 수지상 성장을 억제했다고 판단하려면 가공 직후와 충방전 후의 동일 위치를 같은 배율과 촬영 각도로 비교하고, 무가공 전극도 함께 평가해야 합니다.
-
-[별도 교과 실습에서 수행한 흑연 음극 단면 비교 →](./characterization.md)
+A single image captures the combined effects of processing and cycling. To test whether a pattern suppresses dendrite growth, I would compare the same locations before and after cycling at matched magnification and viewing angle, alongside unpatterned controls.
 
 ---
 
-[프로젝트 목록](../PROJECTS.md)　 ·　[다음 활동 — MoS₂ 박막 성장 →](./feet-lab.md)
+[Projects](../PROJECTS.md)　·　[Next — MoS₂ Thin Films · FEET Lab](../projects/feet-lab.md)

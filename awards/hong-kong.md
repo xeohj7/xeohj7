@@ -1,31 +1,25 @@
-[학부](../README.md)　/　[수상](../AWARDS.md)
+[Profile](../README.md)　/　[Awards](../AWARDS.md)
 
-# 홍콩 글로벌 프로젝트
+# Electrode contact and interfacial reactions in solid-state batteries
 
-> **1위**　 ·　2026.01.23
+> **Hong Kong Global Project · 1st Place** · 23 Jan 2026
 
-**주제**　전고체전지의 전극·고체전해질 계면과 이차전지 제조 기술
+## From electrode fabrication to interface research
 
-**담당**　전고체전지 계면 반응 조사, 제조 장비 현장 조사 및 결과 발표
+While coating and assembling electrodes, I became interested in how processing affects contact between materials. I extended that question to reactions at the interface between electrodes and solid electrolytes.
 
-## 전극 제조 조건과 고체전해질의 계면 접촉
+## Technology review at The Battery Show Asia
 
-배터리 셀을 제작하면서 전극을 어떻게 코팅하고 조립하느냐에 따라 소재끼리 맞닿는 상태가 달라진다는 점에 관심을 갖게 됐습니다. 홍콩 글로벌 프로젝트에서는 이 관심을 전고체전지로 넓혀 전극과 고체전해질 사이에서 일어나는 계면 반응을 조사했습니다.
+I examined battery materials, manufacturing equipment and cell systems in Hong Kong. I compared what I saw at the exhibition with published studies of interfacial reactions.
 
-## 전시 기술 및 문헌 조사 범위
-
-홍콩에서 열린 **The Battery Show Asia**에서 배터리 소재, 제조 장비, 셀과 배터리 시스템을 검토했습니다. 특히 소재와 공정에 대해 서로 다른 질문을 두고 조사했습니다.
-
-| 조사 대상 | 살펴본 질문 |
+| Area | Research question |
 |---|---|
-| 전극과 고체전해질 | 두 소재가 맞닿는 계면에서 어떤 반응이 일어날 수 있는가? |
-| 제조 장비와 공법 | 전극을 만들고 적층하는 과정이 접촉 상태에 어떤 영향을 줄 수 있는가? |
-| 셀과 시스템 | 소재의 특성을 실제 셀 성능과 연결하려면 어떤 조건을 함께 봐야 하는가? |
+| Electrode and electrolyte | Which reactions can occur at the interface? |
+| Manufacturing | How do coating and stacking affect physical contact? |
+| Cell performance | Which process conditions matter when interpreting material properties at cell level? |
 
-## 조사 결과 발표
-
-전극 제작 경험을 출발점으로 전시회에서 살펴본 제조 기술과 계면 반응 조사 결과를 정리해 발표했습니다. 프로젝트에서 **1위**를 수상했습니다.
+I presented the findings alongside examples from electrode fabrication. Our project received first place.
 
 ---
 
-[수상 목록](../AWARDS.md)　 ·　[다음 수상 — COSS 이차전지 동아리 SBRC →](./sbrc.md)
+[Awards](../AWARDS.md)　·　[Next — COSS Battery Club · Excellence Award](../awards/sbrc.md)

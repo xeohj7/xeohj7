@@ -1,51 +1,40 @@
-[학부](../README.md)　/　[프로젝트](../PROJECTS.md)　/　계산재료과학
+[Profile](../README.md)　/　[Projects](../PROJECTS.md)
 
-# F 치환 Li₃InCl₆ 할라이드 고체전해질
+# Fluorine substitution and lithium-ion transport in Li₃InCl₆
 
-> **결정 구조가 유지되면 치환된 F도 격자 안에 안정적으로 남을까?**  
-> 계산에서 F 치환 후에도 결정 골격과 Li⁺ 이동 경로는 유지됐습니다. 한편 에너지 비교에서는 F가 격자에 남는 것보다 LiF를 형성하는 쪽이 더 유리했습니다.
+> **Halide Solid Electrolytes · DFT**
 
-**팀 프로젝트**　밀도범함수이론(DFT) · VASP · 전자 상태밀도(DOS) · 이온 이동 장벽(NEB)
+**Team study** · Density functional theory (DFT), VASP, electronic density of states and nudged elastic band (NEB) calculations.
 
-## 할로겐 치환과 이온 이동 경로
+## Research question
 
-고체전해질은 리튬 이온이 통과할 수 있는 경로를 제공하면서 전자의 이동은 억제해야 합니다. Li₃InCl₆에서는 InCl₆ 팔면체가 골격을 이루고 리튬이 일부 자리만 차지해, 비어 있는 자리를 따라 Li⁺가 이동할 수 있습니다.
+A solid electrolyte must conduct lithium ions while limiting electronic conduction. In Li₃InCl₆, lithium ions can move through vacant sites in a framework of InCl₆ octahedra. Our team studied how replacing some chlorine with fluorine affects that framework and its stability.
 
-이 구조에서 Cl 일부를 F로 바꾸면 치환 지점의 결합 환경이 달라집니다. 팀에서는 이 변화가 결정 전체로 퍼지는지, 전자 구조와 이온의 이동 경로에는 어떤 영향을 주는지 검토했습니다.
+| Analysis | Comparison |
+|---|---|
+| Structure | Optimize both structures in VASP and compare lattice volume and local In–Cl bond lengths |
+| Energetics | Compare total and defect formation energies for lattice substitution and LiF formation |
+| Electronic structure | Examine the density of states and band gap |
+| Ion migration | Compare local barriers and connectivity along migration pathways |
 
-## 치환 전후의 구조 및 에너지 비교 방법
+## Local distortion and phase stability
 
-| 분석 대상 | 방법 | 비교 기준 |
-|---|---|---|
-| 결정 구조 | VASP로 원래 구조와 F 치환 구조를 각각 최적화 | 격자 부피 변화율과 치환 지점 주변 In–Cl 결합 길이 |
-| 에너지 안정성 | 총에너지와 결함 형성 에너지 분석 | F가 격자에 남는 경우와 LiF를 형성하는 경우 |
-| 전자 구조 | 전자 상태밀도와 밴드갭 검토 | 전자가 이동할 수 있는 에너지 상태와 계면의 전자 차단 가능성 |
-| Li⁺ 이동 | NEB 방법으로 경로를 따라 변하는 에너지 비교 | 국소 이동 장벽의 변화와 3차원 경로의 연결성 |
+Pristine Li₃InCl₆ retained monoclinic symmetry after relaxation. Substitution changed neighboring bond lengths while the lattice volume changed by only a few percent. Energy comparisons favored LiF formation over retaining fluorine in the lattice, suggesting a metastable substituted structure.
 
-## 계산 결과와 해석
+An interfacial LiF layer could limit electron transfer. Its formation and effect on cycle life require experimental verification.
 
-### 치환 지점의 결합 길이와 격자 부피 변화
+## Lithium-ion transport
 
-구조 최적화 후 원래의 Li₃InCl₆는 단사정계 대칭을 유지했습니다. F를 치환한 구조에서는 치환 지점 주변의 In–Cl 결합 길이가 달라졌지만, 격자 부피 변화는 수 퍼센트 이내였습니다. **치환의 영향은 결합 길이에서 뚜렷했고 결정 전체의 부피 변화는 작았습니다.**
+The three-dimensional network remained connected despite changes in local migration barriers. Conductivity and interfacial resistance measurements across substitution levels would help establish the practical effect.
 
-### LiF 형성이 계면에 갖는 의미
-
-에너지 비교 결과를 바탕으로 F 치환 구조를 준안정 상태로 해석했습니다. 최적화된 결정이 형태를 유지하더라도 F가 LiF로 분리되는 편이 에너지상 더 유리할 수 있습니다.
-
-LiF는 밴드갭이 넓어 전자의 이동을 억제할 수 있습니다. 따라서 계면에 LiF 층이 생기면 전해질의 추가 분해를 줄일 가능성이 있습니다. 실제 계면층의 형성과 수명 개선 여부는 실험으로 검증할 과제입니다.
-
-### Li⁺ 이동 장벽 및 경로의 연결성
-
-F 치환 후 일부 구간의 이동 장벽은 달라졌지만, 리튬 이온이 이동할 수 있는 3차원 경로는 연결된 상태로 남았습니다. 이동 경로의 연결성만으로 실제 이온전도도까지 같다고 판단하기는 어렵습니다. 후속 검증에서는 치환량별 전도도와 계면 저항을 함께 비교할 수 있습니다.
-
-## 연구 포스터
+## Research poster
 
 *First-Principles Study of Band Gap Modulation and Energetic Stability in F-Doped Li₃InCl₆ Halide Solid Electrolytes*
 
-[![F 치환 Li₃InCl₆의 구조 최적화, 에너지 안정성 및 Li⁺ 확산 분석 포스터 본문](../assets/dft-lic.png)](../assets/dft-lic.png)
+[![DFT research poster](../assets/dft-lic.png)](../assets/dft-lic.png)
 
-**그림 출처**　포스터 오른쪽 하단의 Li⁺ 이동 경로와 NEB 에너지 곡선은 Tongseon Kim, Sungho Choi, *Journal of Power Sources* **567** (2023) 232962, Fig. 3(b)에서 인용했습니다. 해당 그림의 장벽 수치는 팀의 치환 전후 계산값과 구분했습니다.
+The migration pathway and NEB curve at the lower right are from Tongseon Kim and Sungho Choi, *Journal of Power Sources* **567** (2023) 232962, Fig. 3(b). The plotted barriers belong to that reference study.
 
 ---
 
-[프로젝트 목록](../PROJECTS.md)　 ·　[다음 활동 — 전기차 회생제동 →](./alpha.md)
+[Projects](../PROJECTS.md)　·　[Next — Regenerative Braking · EVolve](../projects/alpha.md)

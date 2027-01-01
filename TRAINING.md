@@ -1,28 +1,17 @@
-[← 학부](./README.md)　/　[프로젝트](./PROJECTS.md)　/　[수상](./AWARDS.md)
+[Profile](./README.md)　/　[Projects](./PROJECTS.md)　/　[Awards](./AWARDS.md)　/　[Training](./TRAINING.md)
 
-# 교육과 실습
+# Technical Training
 
 <a name="labview"></a>
-## 반도체 후공정 교육 · LabVIEW
+## Semiconductor Packaging and Testing · LabVIEW
 
-반도체 후공정 교육에서 LabVIEW를 활용한 계측과 제어를 학습했습니다. 장비에서 들어오는 값이 어떻게 운전 판단으로 이어지는지에 관심을 두었습니다.
+I studied how LabVIEW acquires signals from instruments and uses those inputs to control equipment. Two faults in our [InduCTRL mixer](./projects/inductrl.md) illustrate why it helps to test the sensor input and the control rule separately.
 
-### 계측과 제어를 나눠 본 이유
-
-장비가 예상보다 일찍 멈췄다면 센서가 잘못된 신호를 보냈을 수도 있고, 정상적인 신호에 잘못된 정지 기준을 적용했을 수도 있습니다. 입력값과 제어 기준을 따로 점검하면 두 문제를 구분할 수 있습니다.
-
-**관련 프로젝트**　[InduCTRL 자동 교반기](./projects/inductrl.md)에서는 ADAM-3600의 탁도 입력값이 고정된 문제와 분말 투입량에 따라 모터가 일찍 멈추는 문제를 각각 점검했습니다.
+When a reading stayed constant as the suspension changed, I checked the ADAM-3600 input and replaced the faulty sensor. When the signal varied but the motor stopped too early, I compared the stopping rule with visible sediment in the vessel.
 
 <a name="ssa"></a>
-## 스마트 반도체 캠퍼스 · AI 반도체
+## Smart Semiconductor Campus · AI Semiconductors
 
-스마트 반도체 캠퍼스의 AI 반도체 교육 과정을 이수했습니다. 전공에서 공부한 전자재료물성, 반도체소자, 반도체공정과 연결해 제가 관심을 둔 부분은 소자 제작에 쓰이는 박막의 품질을 어떻게 평가하는가입니다.
+I completed the AI semiconductor course as part of my training in electronic materials, device physics and semiconductor processing.
 
-### 전공 공부와 연결한 질문
-
-- **공정**　증착 조건 중 어떤 변수를 바꿔야 박막 성장에 미치는 영향을 구분할 수 있을까?
-- **분석**　박막이 형성됐다는 관찰만으로 결정상까지 판단할 수 있을까?
-
-**관련 학부연구**　[FEET Lab의 MoS₂ 박막 성장 실험](./projects/feet-lab.md)에서 기판 온도를 바꾸며 박막 형성과 라만 신호를 비교했습니다. 해당 실험은 학부연구로 수행했습니다.
-
-[학부 포트폴리오로 돌아가기](./README.md)
+In a separate [FEET Lab study](./projects/feet-lab.md), I varied the substrate temperature during chemical vapor deposition and compared MoS₂ film growth with Raman spectra. The observations helped me distinguish evidence of film formation from evidence of a particular crystal phase.
