@@ -10,7 +10,7 @@
 
 <a name="inductrl"></a>
 ### [InduCTRL 자동 교반기](./projects/inductrl.md)
-`어드밴텍 AIoT InnoWorks`　대기·재시작 판단 일치율 **전체 41/62건**, 75백분위 이상 **15/17건**
+`어드밴텍 AIoT InnoWorks`　ADAM-3600으로 교반기를 제어하고 **정지·재가동 55쌍**을 분석해 제어기와 작업자의 판단 시점을 비교했습니다.
 
 ## 소재 분석·전기화학
 

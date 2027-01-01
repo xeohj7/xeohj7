@@ -29,7 +29,7 @@
 <td valign="top" width="430">
 <h3>Projects　학부 프로젝트</h3>
 <p><a href="./projects/flotation.md"><strong>폐배터리 부유선별 · 졸업 프로젝트</strong></a><br>탄소 순도 97.4% · 회수율 83.9%</p>
-<p><a href="./projects/inductrl.md"><strong>어드밴텍 InnoWorks · InduCTRL</strong></a><br>교반 판단 일치율 66.1% · 선별한 17건은 88.2%</p>
+<p><a href="./projects/inductrl.md"><strong>어드밴텍 InnoWorks · InduCTRL</strong></a><br>센서와 모터 연동 · 11회 운전에서 재교반 시점 분석</p>
 <p><a href="./projects/characterization.md"><strong>이차전지 소재분석공학</strong></a><br>흑연 음극과 전해질 분석 보고서 6편 작성</p>
 <p><a href="./projects/sodium-ion.md"><strong>소듐이온전지 · 산학 프로젝트</strong></a><br>전해질 5종의 하드카본 계면 저항과 열거동 비교</p>
 <p><a href="./projects/dft.md"><strong>DFT · 할라이드 고체전해질</strong></a><br>Li₃InCl₆의 F 치환과 리튬 이온 이동 경로 분석</p>
