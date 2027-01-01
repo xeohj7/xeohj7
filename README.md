@@ -1,4 +1,4 @@
-![학부 포트폴리오 · 탄소 순도 97.4% · 교반 정지 판단과 육안 관찰 17회 중 15회 일치 · 소재분석 보고서 6편](./overview.svg)
+![Materials Engineering · Battery cells, thin films and process control](./materials-lab-notes.svg)
 
 **신소재공학 학부 포트폴리오　 /　 배터리 설계 · 소재 분석 · 공정 제어**
 
