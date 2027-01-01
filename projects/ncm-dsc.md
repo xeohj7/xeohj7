@@ -2,7 +2,7 @@
 
 # Effects of nickel content and state of charge on heat release
 
-> **NCM Cathodes · SBRC**
+> **NCM Cathodes · SBRC** · <sub>2025</sub>
 
 **Third COSS Battery Competition** · I participated in the SBRC team study of NCM cathode thermal stability using differential scanning calorimetry (DSC).
 

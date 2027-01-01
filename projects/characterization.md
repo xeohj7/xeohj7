@@ -2,7 +2,7 @@
 
 # Graphite anodes and electrolyte solvents in lithium-ion cells
 
-> **Battery Materials Characterization** · Six laboratory studies
+> **Battery Materials Characterization** · Six laboratory studies · <sub>2025</sub>
 
 I prepared electrode and electrolyte samples, collected microscopy and spectroscopy data, and interpreted the results in six laboratory reports. I used different sample sets to examine cycling effects, compare graphite structures and identify electrolyte solvents.
 

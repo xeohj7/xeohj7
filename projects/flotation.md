@@ -2,7 +2,7 @@
 
 # Graphite recovery from battery black mass by froth flotation
 
-> **Battery Recycling · Capstone**
+> **Battery Recycling · Capstone** · <sub>2026</sub>
 
 **My role** · Preparing samples, collecting flotation products, correcting ICP concentrations for dilution and reviewing expected XRD peaks.
 

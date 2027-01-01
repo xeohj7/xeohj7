@@ -2,7 +2,7 @@
 
 # Fluorine substitution and lithium-ion transport in Li₃InCl₆
 
-> **Halide Solid Electrolytes · DFT**
+> **Halide Solid Electrolytes · DFT** · <sub>2026</sub>
 
 **Team study** · Density functional theory (DFT), VASP, electronic density of states and nudged elastic band (NEB) calculations.
 
