@@ -8,13 +8,13 @@
 
 **My role** · I adjusted laser settings to control the thickness and surface pattern of lithium metal, assembled cells, and examined the electrodes after cycling.
 
-## How electrode geometry affects transport
+## From thick electrodes to lithium metal
 
 In a 2025 study, Baek and colleagues, including Prof. Hong-Keun Kim, combined experiments and electrochemical modeling to compare thick lithium-ion battery electrodes with and without laser-formed structures. They found that structuring improved ion transport and reduced polarization.
 
-My work focused on lithium metal. I wanted to distinguish features left by laser processing from deposits that formed during charging and discharging.
+In a follow-up study at ET Lab, I applied the same idea of controlling electrode geometry to lithium metal. I examined how laser settings related to the surface features visible after cycling. The challenge was to distinguish marks left by the laser from lithium deposits formed during cycling.
 
-## Separating machining effects from cycling effects
+## Comparing laser settings with surface morphology
 
 For each specimen, I compared the surface features in scanning electron microscopy (SEM) images with the laser settings used to prepare that electrode.
 
@@ -26,7 +26,7 @@ For each specimen, I compared the surface features in scanning electron microsco
 
 A single image captures the combined effects of processing and cycling. To test whether a pattern suppresses dendrite growth, I would compare the same locations before and after cycling at matched magnification and viewing angle, alongside unpatterned controls.
 
-## Related lab publication
+## Original study
 
 J. Baek et al. (2025). [Unveiling the effects of laser structuring on thick electrodes using an electrochemical model](https://doi.org/10.1016/j.jpowsour.2025.238052) · *Journal of Power Sources*  
 DOI 10.1016/j.jpowsour.2025.238052
