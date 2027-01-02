@@ -10,13 +10,19 @@
 <text x="45" y="171" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="23" fill="#a4b1c1">Battery cells · Thin films · Process control</text></svg></a>
 <nav><a href="../index.html#projects">← Projects</a><a href="../index.html">Hyungju Seo</a></nav>
 <article><header><div class="meta"><b>NCM Cathodes · SBRC</b><span>2025</span></div><h1>Effects of nickel content and state of charge on heat release</h1></header>
-<p><strong>Third COSS Battery Competition</strong> · I participated in the SBRC team study of NCM cathode thermal stability using differential scanning calorimetry (DSC).</p>
+<p><strong>3rd COSS Joint Battery Competition · Research Results</strong> · Our SBRC team used differential scanning calorimetry (DSC) to compare three cathode compositions. At full charge, the main exotherm began near 190 °C for NCM 811, compared with 240 °C for NCM 622 and 250 °C for NCM 523.</p>
 <h2>Comparing cathodes at matched states of charge</h2>
 <p>Charging removes lithium from the cathode, which can affect heat release. We first compared charge states within each composition, then compared fully charged specimens across compositions.</p>
 <p>We targeted 0%, 50% and 100% state of charge (SOC). We heated approximately 2 mg of each sample from 20 to 450 °C at 10 °C/min.</p>
-<h2>Fully charged electrodes</h2>
+<h2>How charge state changed the DSC curves</h2>
+<table class="gallery"><thead><tr><th>NCM 523</th><th>NCM 622</th><th>NCM 811</th></tr></thead><tbody><tr><td><a class="photo" href="../assets/ncm-523-soc.png"><img src="../assets/ncm-523-soc.png" alt="NCM 523 heat flow at three nominal states of charge"></a></td><td><a class="photo" href="../assets/ncm-622-soc.png"><img src="../assets/ncm-622-soc.png" alt="NCM 622 heat flow at three nominal states of charge"></a></td><td><a class="photo" href="../assets/ncm-811-soc.png"><img src="../assets/ncm-811-soc.png" alt="NCM 811 heat flow at three nominal states of charge"></a></td></tr></tbody></table>
+<p>Figures 1–3. Black, red and blue represent nominal 100%, 50% and 0% SOC, respectively. The suffixes _0, _0.5 and _1 denote relative lithium content. Each plot uses its own vertical scale.</p>
+<p><strong>NCM 523.</strong> The fully charged sample showed a small change near 160 °C and a much steeper rise above 250 °C. Between 300 and 350 °C, its heat flow exceeded that of both less charged samples.</p>
+<p><strong>NCM 622.</strong> The main rise shifted toward lower temperatures as SOC increased. The fully charged trace developed a shoulder near 300 °C, while the discharged trace rose more gradually over the same range.</p>
+<p><strong>NCM 811.</strong> The fully charged electrode showed a distinct peak near 200 °C and a broader feature near 270 °C. Neither lower-SOC trace showed the sharp 200 °C peak. Above 300 °C, the intermediate sample showed higher heat flow than the fully charged sample, so the ordering depended on temperature.</p>
+<h2>Nickel content at full charge</h2>
 <p><a class="photo" href="../assets/ncm.png"><img src="../assets/ncm.png" alt="DSC traces for three fully charged cathodes"></a></p>
-<p><em>Figure 4. Black, red and blue denote NCM 523, 622 and 811, respectively. The final zero in the sample label indicates the fully charged condition.</em></p>
+<p><em>Figure 4. Here color identifies composition. Black, red and blue denote NCM 523, 622 and 811, respectively. The final zero in the sample label indicates the fully charged condition.</em></p>
 <div class="scroll"><table>
 <thead>
 <tr>
@@ -45,10 +51,12 @@
 <td>~190 °C</td>
 </tr>
 </tbody></table></div>
-<p>The main exotherm in NCM 811 began about 50 °C below NCM 622 and 60 °C below NCM 523. These measurements apply to recovered electrodes. Cell-level thermal runaway requires separate testing.</p>
-<h2>Uncertainty in the intermediate SOC</h2>
-<p>NCM 622 and 811 tended to release heat at lower temperatures as lithium content decreased. We initially set current from a nominal capacity of 190 mAh/g and used half the constant-current charging time to target 50% SOC. Recalculation using measured capacities suggested an actual range of <strong>40–70%</strong>.</p>
-<p>We proposed measuring stabilized capacity after initial cycling and using cumulative charge to set SOC for each electrode.</p>
+<p>The main exotherm in NCM 811 began about 50 °C below NCM 622 and 60 °C below NCM 523. The small changes near 160 °C in NCM 523 and 622 preceded their main exotherms. Using the first detectable signal would therefore give a different ranking from using the onset of the main reaction.</p>
+<h2>What the earlier onset means</h2>
+<p>We proposed that oxygen released as the charged cathode structure destabilized could react with other electrode components and contribute to the earlier exotherm in NCM 811. DSC measured heat flow in recovered electrodes. Confirming oxygen release would require gas analysis, and the onset temperatures cannot be used as thermal runaway thresholds for complete cells.</p>
+<h2>Why the 50% SOC comparison was uncertain</h2>
+<p>We initially set current from a nominal capacity of 190 mAh/g and used half the constant-current charging time to target 50% SOC. Recalculation using measured capacities suggested an actual range of <strong>40–70%</strong>.</p>
+<p>The intermediate traces therefore represent a range of charge states. For a closer comparison, we proposed measuring stabilized capacity after initial cycling and using cumulative charge to set SOC for each electrode.</p>
 <p><em>Source: SBRC competition presentation, pp. 4–10.</em></p>
 </article>
 <nav><a href="../index.html#projects">← Projects</a><a href="./alpha.html">Next · Regenerative Braking · EVolve →</a></nav>
