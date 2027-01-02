@@ -14,9 +14,13 @@ In a follow-up to the lab’s work on phase tuning by Pd sulfidation, I investig
 
 Several samples produced Raman signals too weak to identify the crystal phase. I varied the substrate temperature during chemical vapor deposition (CVD) while holding the other growth conditions constant. I also helped fabricate thin-film devices.
 
-## Characterization
+## Results and Interpretation
 
-I compared film formation and Raman spectra across substrate temperatures. Adjusting the temperature improved film formation, but some spectra remained too weak to determine whether the fraction of the metallic 1T phase had changed.
+**Film growth.** MoS₂ film formation improved when I adjusted the substrate temperature. I considered two possible explanations for poorer growth at the temperature extremes — limited nucleation at lower temperatures and film degradation at higher temperatures.
+
+**Raman response.** I compared Raman spectra across the growth conditions. Even when film formation improved, several samples still produced weak signals, so I could not establish a consistent increase in Raman intensity.
+
+**Phase identification.** I used the growth observations to guide subsequent temperature adjustments. The weak Raman signals limited phase identification, so I could not quantify the fraction of metallic 1T MoS₂.
 
 ## Reference
 
